@@ -16,8 +16,8 @@ export default {
       },
       borderRadius: { card: '12px' },
       boxShadow: {
-        card: '0 1px 2px rgba(17,32,58,0.04), 0 8px 24px -12px rgba(17,32,58,0.14)',
-        lift: '0 2px 4px rgba(17,32,58,0.05), 0 18px 40px -16px rgba(17,32,58,0.22)',
+        card: '0 1px 2px rgba(17,32,58,0.04), 0 4px 12px -4px rgba(17,32,58,0.06), 0 16px 32px -16px rgba(17,32,58,0.12)',
+        lift: '0 2px 4px rgba(17,32,58,0.05), 0 12px 24px -8px rgba(17,32,58,0.10), 0 32px 56px -24px rgba(17,32,58,0.28)',
       },
     },
   },

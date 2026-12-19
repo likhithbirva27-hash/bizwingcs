@@ -16,9 +16,14 @@ export function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label="Chat with BizWing on WhatsApp"
       data-testid="whatsapp-float-button"
-      className="fixed bottom-5 right-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lift transition-transform duration-200 hover:scale-105 sm:bottom-6 sm:right-6"
+      className="group fixed bottom-5 right-5 z-40 inline-flex items-center sm:bottom-6 sm:right-6"
     >
-      <WhatsAppIcon className="h-7 w-7" />
+      <span className="pointer-events-none mr-3 hidden translate-x-2 rounded-full bg-navy px-4 py-2 text-sm font-semibold text-white opacity-0 shadow-lift transition-[opacity,transform] duration-200 lg:inline-block lg:group-hover:translate-x-0 lg:group-hover:opacity-100 lg:group-focus-visible:translate-x-0 lg:group-focus-visible:opacity-100">
+        Chat with us
+      </span>
+      <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lift transition-transform duration-200 group-hover:scale-105">
+        <WhatsAppIcon className="h-7 w-7" />
+      </span>
     </a>
   );
 }

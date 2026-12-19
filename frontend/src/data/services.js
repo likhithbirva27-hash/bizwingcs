@@ -10,6 +10,7 @@ export const services = [
     slug: 'business-setup',
     title: 'Business Setup & Management',
     menuLine: 'Mainland, free zone and offshore formation',
+    subsHeading: 'Business setup services',
     icon: Building2,
     image: '/images/dubai-business-district.jpg',
     summary:
@@ -49,6 +50,7 @@ export const services = [
     slug: 'aml-compliance',
     title: 'AML & Compliance',
     menuLine: 'AML/CFT programmes, MLRO support and audits',
+    subsHeading: 'Our AML & compliance services',
     icon: ShieldCheck,
     image: '/images/compliance-review.jpg',
     summary:
@@ -89,6 +91,7 @@ export const services = [
     slug: 'tax-advisory',
     title: 'Tax Advisory',
     menuLine: 'Corporate tax, VAT, transfer pricing and ESR',
+    subsHeading: 'Tax advisory services',
     icon: Receipt,
     image: '/images/tax-documents.jpg',
     summary:
@@ -126,6 +129,7 @@ export const services = [
     slug: 'it-services',
     title: 'IT Services',
     menuLine: 'Setup, security, cloud and managed support',
+    subsHeading: 'What our IT team delivers',
     icon: Laptop,
     image: '/images/it-infrastructure.jpg',
     summary:
@@ -164,3 +168,4 @@ export const services = [
 ];
 
 export const getService = (slug) => services.find((s) => s.slug === slug);
+export const subId = (title) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

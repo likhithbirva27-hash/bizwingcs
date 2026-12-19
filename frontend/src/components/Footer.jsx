@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Clock, Linkedin, Instagram, Facebook, Twitter } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Linkedin, Instagram, Facebook, Twitter, ArrowUp } from 'lucide-react';
 import { site, telHref, mailHref, waHref } from '../config/site.js';
 import { services } from '../data/services.js';
 import { WhatsAppIcon } from './WhatsApp.jsx';
@@ -24,7 +24,7 @@ export default function Footer() {
 
   return (
     <footer className="on-dark bg-ink text-slate-300" data-testid="site-footer">
-      <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.2fr_1.4fr]">
+      <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.2fr_1.4fr] lg:py-20">
         <div>
           <img src="/logo-white.svg" alt="BizWing Corporate Services" width="180" height="63" className="h-12 w-auto" loading="lazy" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed text-slate-300">{site.shortDescription}</p>
@@ -73,14 +73,24 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/10">
-        <div className="container-x flex flex-col gap-3 pb-24 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+      <div className="container-x"><div className="h-px bg-gradient-to-r from-brand via-brand/50 to-white/10" aria-hidden="true" /></div>
+      <div>
+        <div className="container-x flex flex-col gap-4 pb-24 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
           <p data-testid="footer-copyright">
             © {new Date().getFullYear()} {site.legalName.replace(/\.$/, '')}. All rights reserved. · Trade Licence No. {site.tradeLicence}
           </p>
-          <div className="flex gap-5">
+          <div className="flex items-center gap-5">
             <Link to="/privacy-policy" className="hover:text-white" data-testid="footer-privacy-link">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-white" data-testid="footer-terms-link">Terms of Use</Link>
+            <button
+              type="button"
+              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+              aria-label="Back to top"
+              className="ml-2 inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-brand hover:bg-brand"
+              data-testid="footer-back-to-top"
+            >
+              <ArrowUp className="h-4 w-4" />
+            </button>
           </div>
         </div>
       </div>

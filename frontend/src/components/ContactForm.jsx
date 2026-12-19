@@ -89,11 +89,17 @@ export function ContactForm() {
 
   if (status === 'success') {
     return (
-      <div className="card flex flex-col items-start gap-4 p-8 sm:p-10" role="status" data-testid="contact-success">
-        <CheckCircle2 className="h-12 w-12 text-green-600" aria-hidden="true" />
-        <h2 className="text-2xl font-extrabold">Thank you – we’ve received your enquiry</h2>
-        <p className="text-[15px] leading-relaxed text-body">A member of our team will get back to you shortly. If your matter is urgent, please call or WhatsApp us.</p>
-        <button type="button" className="btn-outline mt-2" onClick={() => { setValues((v) => ({ ...v, message: '' })); setStatus('idle'); }} data-testid="contact-send-another">
+      <div className="relative overflow-hidden rounded-2xl border border-navy/[0.07] bg-white p-8 shadow-lift sm:p-12" role="status" data-testid="contact-success">
+        <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-brand" />
+        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-green-50 ring-8 ring-green-50/50"><CheckCircle2 className="h-9 w-9 text-green-600" aria-hidden="true" /></span>
+        <h2 className="mt-7 text-2xl font-extrabold sm:text-3xl">Thank you – we’ve received your enquiry</h2>
+        <p className="mt-3 max-w-[60ch] text-[15px] leading-relaxed text-body">A member of our team will review your message and get back to you shortly. If your matter is urgent, please call or WhatsApp us.</p>
+        <ol className="mt-8 grid gap-4 sm:grid-cols-3">
+          {['We review your enquiry', 'We contact you to discuss', 'You receive a written quote'].map((t, i) => (
+            <li key={t} className="rounded-xl bg-mist p-4 text-sm font-semibold text-navy"><span className="mb-2 block font-heading text-brand">0{i + 1}</span>{t}</li>
+          ))}
+        </ol>
+        <button type="button" className="btn-outline mt-8" onClick={() => { setValues((v) => ({ ...v, message: '' })); setStatus('idle'); }} data-testid="contact-send-another">
           Send another enquiry
         </button>
       </div>
@@ -101,7 +107,7 @@ export function ContactForm() {
   }
 
   return (
-    <form noValidate onSubmit={onSubmit} className="card space-y-5 p-6 sm:p-10" data-testid="contact-form">
+    <form noValidate onSubmit={onSubmit} className="space-y-5 rounded-2xl border border-navy/[0.07] bg-white p-6 shadow-lift sm:p-10" data-testid="contact-form">
       <div>
         <h2 className="text-2xl font-extrabold">Send us an enquiry</h2>
         <p className="mt-2 text-[15px] text-body">Fields marked <span className="text-brand">*</span> are required.</p>

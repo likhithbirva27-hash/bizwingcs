@@ -37,6 +37,10 @@ export const site = {
   // Web3Forms access key (free at https://web3forms.com). Enquiries are emailed to the address you register there.
   web3formsAccessKey: 'YOUR_WEB3FORMS_ACCESS_KEY',
 
+  // Client testimonials (only real ones, with permission). The section stays hidden while this list is empty.
+  // Format of each item: { quote: '', name: '', role: '', company: '' }
+  testimonials: [],
+
   // Image used when pages are shared on social media / WhatsApp
   ogImage: '/images/hero-dubai-skyline.jpg',
 };

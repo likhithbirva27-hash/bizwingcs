@@ -14,28 +14,29 @@
 
 @layer components {
   .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
-  .section { @apply py-16 sm:py-24; }
-  .eyebrow { @apply inline-flex items-center gap-2 font-heading text-xs font-bold uppercase tracking-[0.18em] text-brand; }
-  .eyebrow::before { content: ''; @apply h-0.5 w-6 bg-brand; }
+  .section { @apply py-16 lg:py-24; }
+  .eyebrow { @apply inline-flex items-center gap-3 font-heading text-xs font-bold uppercase tracking-[0.24em] text-brand; }
+  .eyebrow::before { content: ''; @apply h-0.5 w-8 rounded-full bg-brand; }
   .eyebrow-light { @apply text-white; }
   .eyebrow-light::before { @apply bg-brand; }
-  .h2 { @apply font-heading text-3xl font-extrabold leading-tight text-navy sm:text-4xl; }
-  .lead { @apply text-base leading-relaxed text-body md:text-lg; }
+  .h2 { @apply font-heading font-extrabold text-navy; font-size: clamp(1.85rem, 1.3rem + 1.9vw, 2.8rem); line-height: 1.12; letter-spacing: -0.02em; }
+  .lead { @apply max-w-[70ch] text-base leading-relaxed text-body md:text-lg; }
   .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-[background-color,color,transform,box-shadow] duration-200 hover:-translate-y-0.5 active:translate-y-0; }
   .btn-primary { @apply btn bg-brand text-white shadow-[0_8px_20px_-8px_rgba(228,30,47,0.6)] hover:bg-[#c81a29]; }
   .btn-outline { @apply btn border border-navy/20 bg-white text-navy hover:border-navy hover:bg-navy hover:text-white; }
   .btn-ghost-light { @apply btn border border-white/40 text-white hover:bg-white hover:text-navy; }
-  .card { @apply rounded-card border border-navy/[0.07] bg-white shadow-card; }
+  .card { @apply rounded-2xl border border-navy/[0.07] bg-white shadow-card; }
   .icon-tile { @apply inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-brand/[0.08] text-brand; }
   .field { @apply mt-1.5 block w-full rounded-[10px] border border-navy/15 bg-white px-4 py-3 text-[15px] text-navy placeholder:text-body/50 transition-[border-color,box-shadow] focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/15; }
   .field-error { @apply border-brand focus:border-brand focus:ring-brand/20; }
 }
 
-.fade-in { animation: fadeIn 0.5s ease-out both; }
-.fade-in-2 { animation: fadeIn 0.5s ease-out 0.1s both; }
-.fade-in-3 { animation: fadeIn 0.5s ease-out 0.2s both; }
-@keyframes fadeIn { from { opacity: 0.001; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fadeIn 0.3s ease-out both; }
+.fade-in-2 { animation: fadeIn 0.3s ease-out 0.06s both; }
+.fade-in-3 { animation: fadeIn 0.3s ease-out 0.12s both; }
+.fade-in-fast { animation: fadeIn 0.18s ease-out both; }
+@keyframes fadeIn { from { opacity: 0.4; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
-  .fade-in, .fade-in-2, .fade-in-3 { animation: none; }
+  .fade-in, .fade-in-2, .fade-in-3, .fade-in-fast { animation: none; }
   html { scroll-behavior: auto; }
 }

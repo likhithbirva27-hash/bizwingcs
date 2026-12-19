@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
 import { Seo } from '../components/Seo.jsx';
-import { PageHero, CtaBand } from '../components/ui.jsx';
+import { PageHero, CtaBand } from '../components/Sections.jsx';
+import { Photo } from '../components/Primitives.jsx';
 import { services } from '../data/services.js';
 import { pageMeta } from '../data/seo.js';
 
@@ -19,11 +20,11 @@ export default function Services() {
         <div className="container-x space-y-10">
           {services.map((s, idx) => (
             <article key={s.slug} className="card grid overflow-hidden lg:grid-cols-[0.9fr_1.4fr]" data-testid={`services-overview-${s.slug}`}>
-              <div className={`relative min-h-[220px] ${idx % 2 ? 'lg:order-2' : ''}`}>
-                <img src={s.image} alt={s.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              <div className={`p-3 ${idx % 2 ? 'lg:order-2' : ''}`}>
+                <Photo src={s.image} alt={s.title} className="aspect-[16/10] h-full lg:aspect-auto" />
               </div>
               <div className="p-7 sm:p-10">
-                <span className="icon-tile"><s.icon className="h-6 w-6" aria-hidden="true" /></span>
+                <span className="flex h-14 w-14 items-center justify-center rounded-xl bg-navy text-white"><s.icon className="h-6 w-6" aria-hidden="true" /></span>
                 <h2 className="mt-5 text-2xl font-extrabold sm:text-3xl">{s.title}</h2>
                 <p className="mt-3 text-[15px] leading-relaxed text-body">{s.summary}</p>
                 <ul className="mt-6 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
@@ -32,7 +33,7 @@ export default function Services() {
                   ))}
                 </ul>
                 <Link to={`/services/${s.slug}`} className="btn-outline mt-8" data-testid={`services-overview-link-${s.slug}`}>
-                  Explore {s.title} <ArrowRight className="h-4 w-4" />
+                  View service details <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
             </article>

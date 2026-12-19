@@ -1,10 +1,10 @@
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout.jsx';
-import Home from './pages/Home.jsx';
+import Home from './pages/HomePage.jsx';
 import Services from './pages/Services.jsx';
-import ServicePage from './pages/ServicePage.jsx';
+import ServicePage from './pages/ServiceDetail.jsx';
 import Industries from './pages/Industries.jsx';
-import About from './pages/About.jsx';
+import About from './pages/AboutPage.jsx';
 import Contact from './pages/Contact.jsx';
 import Privacy from './pages/Privacy.jsx';
 import Terms from './pages/Terms.jsx';

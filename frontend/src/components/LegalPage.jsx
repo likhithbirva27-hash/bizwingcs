@@ -1,5 +1,5 @@
 import { AlertTriangle } from 'lucide-react';
-import { PageHero } from './ui.jsx';
+import { PageHero } from './Sections.jsx';
 
 export function LegalPage({ title, updated, sections }) {
   return (

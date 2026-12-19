@@ -14,6 +14,11 @@ Build a professional, mobile-first marketing website for BizWing Corporate Servi
 - Contact form (validation, honeypot, Web3Forms POST, not-configured/error/success states, ?service= preselect)
 - SEO build plugin, SPA fallbacks, README
 
+## Visual upgrade (2026-12-19)
+- Top bar, white sticky header with scroll shadow, larger logo, services mega-menu with sub-service deep links
+- Split home hero with layered photo + floating card, overlapping trust strip, larger service cards, Why BizWing + highlight panel, timeline process, industry tiles, config-driven testimonials (hidden when empty), two-column FAQ with smooth accordion, deep-navy CTA band
+- Service pages: hero CTAs, sticky help box, proper sub-service headings, related services; About mission/vision + why band; Contact redesign + success state; footer red divider + back-to-top; WhatsApp "Chat with us" label
+
 ## Backlog
 - P1: Real contact details, Web3Forms key, map URL, domain (client)
 - P2: Legal review of Privacy/Terms; analytics (needs privacy update); Arabic version
