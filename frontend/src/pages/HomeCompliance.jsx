@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Check, ShieldCheck, UserCheck, Send, ClipboardCheck, Target, ScanSearch, Scale, Users2, FileCheck2, LockKeyhole, Layers, Receipt, Laptop, Building2, ArrowRight } from 'lucide-react';
+import { Check, ShieldCheck, UserCheck, Send, ClipboardCheck, Target, ScanSearch, Scale, Users2, FileCheck2, LockKeyhole, Layers, Receipt, BookOpen, Laptop, Building2, ArrowRight } from 'lucide-react';
 import { Seo } from '../components/Seo.jsx';
 import { SectionHeading, Photo, LinePattern } from '../components/Primitives.jsx';
 import { HeroActions, CtaBand, FaqSection, Timeline, Testimonials } from '../components/Sections.jsx';
@@ -36,6 +36,7 @@ const reasons = [
 
 const supporting = [
   { icon: Receipt, title: 'Tax Advisory', text: 'Corporate tax and VAT registration, returns and FTA support.', to: '/services/tax-advisory' },
+  { icon: BookOpen, title: 'Accounting & Bookkeeping', text: 'Monthly books, management accounts and payroll, kept ready for review.', to: '/services/accounting-bookkeeping' },
   { icon: Laptop, title: 'IT & Cybersecurity', text: 'Protect customer data and keep secure, retrievable compliance records.', to: '/services/it-services' },
 ];
 
@@ -150,8 +151,8 @@ function SupportingServices() {
   return (
     <section className="section bg-mist">
       <div className="container-x">
-        <SectionHeading eyebrow="Supporting services" title="Beyond compliance" text="Tax and technology support that complements your compliance programme." />
-        <div className="mt-12 grid gap-5 md:grid-cols-2">
+        <SectionHeading eyebrow="Supporting services" title="Beyond compliance" text="Tax, accounting and technology support that complements your compliance programme." />
+        <div className="mt-12 grid gap-5 md:grid-cols-3">
           {supporting.map((s) => (
             <Link key={s.title} to={s.to} className="group flex gap-5 rounded-2xl border border-navy/[0.07] bg-white p-7 shadow-card transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-lift" data-testid={`supporting-${s.to.split('/').pop()}`}>
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-navy text-white"><s.icon className="h-5 w-5" aria-hidden="true" /></span>

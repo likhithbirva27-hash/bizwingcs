@@ -20,6 +20,7 @@ function MobileMenu({ onClose }) {
           ))}
         </div>
         <NavLink to="/services/tax-advisory" onClick={onClose} className={item} data-testid="mobile-nav-tax">Tax</NavLink>
+        <NavLink to="/services/accounting-bookkeeping" onClick={onClose} className={item} data-testid="mobile-nav-accounting">Accounting</NavLink>
         <NavLink to="/services/it-services" onClick={onClose} className={item} data-testid="mobile-nav-it">IT & Cybersecurity</NavLink>
         <NavLink to="/industries" onClick={onClose} className={item} data-testid="mobile-nav-industries">Industries</NavLink>
         <NavLink to="/about" onClick={onClose} className={item} data-testid="mobile-nav-about">About</NavLink>
@@ -63,6 +64,7 @@ export default function SiteHeader() {
           <NavLink to="/" end className={navLinkClass} data-testid="nav-home">Home</NavLink>
           <MegaMenu active={pathname.startsWith('/compliance') || pathname === '/services/aml-compliance'} />
           <NavLink to="/services/tax-advisory" className={navLinkClass} data-testid="nav-tax">Tax</NavLink>
+          <NavLink to="/services/accounting-bookkeeping" className={navLinkClass} data-testid="nav-accounting">Accounting</NavLink>
           <NavLink to="/services/it-services" className={navLinkClass} data-testid="nav-it">IT & Cybersecurity</NavLink>
           <NavLink to="/industries" className={navLinkClass} data-testid="nav-industries">Industries</NavLink>
           <NavLink to="/about" className={navLinkClass} data-testid="nav-about">About</NavLink>

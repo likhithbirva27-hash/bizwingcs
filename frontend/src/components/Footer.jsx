@@ -55,7 +55,7 @@ export default function Footer() {
         <div>
           <FooterHeading>Other services</FooterHeading>
           <ul className="space-y-3">
-            {[['tax-advisory', 'Tax Advisory'], ['it-services', 'IT & Cybersecurity'], ['business-setup', 'Corporate support']].map(([slug, label]) => (
+            {[['tax-advisory', 'Tax Advisory'], ['accounting-bookkeeping', 'Accounting & Bookkeeping'], ['it-services', 'IT & Cybersecurity'], ['business-setup', 'Corporate support']].map(([slug, label]) => (
               <li key={slug}><Link to={`/services/${slug}`} className={linkCls} data-testid={`footer-service-${slug}`}>{label}</Link></li>
             ))}
           </ul>

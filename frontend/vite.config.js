@@ -33,7 +33,7 @@ function jsonLd() {
     name: site.name,
     legalName: site.legalName,
     description: site.shortDescription,
-    knowsAbout: ['AML/CFT compliance', 'Outsourced MLRO', 'goAML reporting', 'KYC and sanctions screening', 'AML audit', 'UAE corporate tax and VAT', 'IT and cybersecurity'],
+    knowsAbout: ['AML/CFT compliance', 'Outsourced MLRO', 'goAML reporting', 'KYC and sanctions screening', 'AML audit', 'UAE corporate tax and VAT', 'Accounting and bookkeeping', 'IT and cybersecurity'],
     url: base + '/',
     logo: base + '/logo.svg',
     image: base + site.ogImage,

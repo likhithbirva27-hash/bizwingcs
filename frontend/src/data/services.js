@@ -3,6 +3,7 @@ import {
   ShieldCheck, Target, FileText, UserCheck, ScanSearch, Search, Send, GraduationCap, ClipboardCheck,
   Receipt, Percent, ArrowLeftRight, Scale, HeartPulse, MessagesSquare,
   Laptop, Wifi, Smartphone, Lock, Cloud, Cctv, Headset, Globe,
+  BookOpen, Repeat, BarChart3, FileSpreadsheet, Banknote, Wrench, FolderCheck,
 } from 'lucide-react';
 
 export const services = [
@@ -123,6 +124,46 @@ export const services = [
       { q: 'When do I need to register for VAT?', a: 'VAT registration is mandatory once taxable supplies and imports exceed AED 375,000 over the previous 12 months or are expected to in the next 30 days. Voluntary registration is possible from AED 187,500. We assess your figures and handle the registration.' },
       { q: 'Do free zone companies pay corporate tax?', a: 'Free zone companies are within the corporate tax regime. Some may benefit from a preferential rate on qualifying income if they meet specific conditions, which need careful assessment and ongoing compliance.' },
       { q: 'Can you help if the FTA has contacted us?', a: 'Yes. We review the request, help you gather the right information and prepare a clear, accurate response, and can support you through an audit.' },
+    ],
+  },
+  {
+    slug: 'accounting-bookkeeping',
+    title: 'Accounting & Bookkeeping',
+    menuLine: 'Bookkeeping, management accounts and payroll',
+    subsHeading: 'Accounting and bookkeeping services',
+    icon: BookOpen,
+    image: '/images/accounting-bookkeeping.jpg',
+    summary:
+      'Accurate monthly bookkeeping, reconciliations, management accounts, year-end support and payroll – books that stand up to VAT, corporate tax and AML review.',
+    intro:
+      'Clean, up-to-date books are the base for everything else a regulated business has to show: correct VAT and corporate tax returns, reliable figures for management, and transaction records that support your AML obligations. We keep your accounts current every month, so filings and reviews are straightforward rather than a scramble.',
+    subs: [
+      { icon: BookOpen, title: 'Monthly bookkeeping', text: 'Recording sales, purchases, expenses and other transactions accurately and on time, every month.' },
+      { icon: Repeat, title: 'Bank, card & supplier reconciliations', text: 'Regular reconciliations so your records match your bank, card and supplier statements.' },
+      { icon: Banknote, title: 'Payables & receivables', text: 'Tracking what you owe and what you are owed, with clear ageing reports and follow-up support.' },
+      { icon: BarChart3, title: 'Management accounts', text: 'Monthly or quarterly profit and loss, balance sheet and cash flow reports in plain English.' },
+      { icon: FileSpreadsheet, title: 'Year-end accounts & audit support', text: 'Year-end financial statements and organised records ready for your external auditor.' },
+      { icon: Users, title: 'Payroll & WPS support', text: 'Monthly payroll processing, payslips and support with Wage Protection System salary transfers.' },
+      { icon: Wrench, title: 'System setup & backlog clean-up', text: 'Accounting system setup, and catch-up work to bring overdue or untidy books up to date.' },
+      { icon: FolderCheck, title: 'Records ready for review', text: 'Books and supporting documents kept ready for VAT, corporate tax and AML record-keeping reviews.' },
+    ],
+    whoFor: [
+      'SMEs without an in-house accountant',
+      'Regulated businesses that need reliable records for tax and AML reviews',
+      'Companies with backlog or untidy books to bring up to date',
+      'Growing teams that want monthly figures to make decisions',
+    ],
+    process: [
+      { title: 'Review your records', text: 'We look at your current books, systems, bank accounts and reporting needs.' },
+      { title: 'Set up the routine', text: 'We agree a monthly calendar, document flow and the reports you will receive.' },
+      { title: 'Keep the books', text: 'Transactions recorded, accounts reconciled and payroll processed each month.' },
+      { title: 'Report and support', text: 'Management accounts delivered and records kept ready for tax filings and audits.' },
+    ],
+    faqs: [
+      { q: 'Which accounting software do you work with?', a: 'We work with the cloud accounting system you already use, or recommend one that suits your size and reporting needs and set it up for you.' },
+      { q: 'Can you clean up books that are months behind?', a: 'Yes. We bring backlog accounts up to date, reconcile them properly and then keep them current on a monthly routine.' },
+      { q: 'How does bookkeeping connect with tax and AML?', a: 'Accurate books feed directly into correct VAT and corporate tax returns, and well-kept transaction records support your AML record-keeping and any supervisory review.' },
+      { q: 'Do you prepare accounts for our external audit?', a: 'We prepare year-end financial statements and organise the supporting records your external auditor needs. The audit itself is carried out by an independent registered auditor.' },
     ],
   },
   {

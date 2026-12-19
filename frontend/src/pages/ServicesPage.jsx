@@ -45,9 +45,9 @@ export default function ServicesPage() {
 
       <section className="section bg-mist">
         <div className="container-x">
-          <SectionHeading eyebrow="Supporting services" title="Tax and technology" />
-          <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            {['tax-advisory', 'it-services'].map((slug) => <OtherService key={slug} s={getService(slug)} />)}
+          <SectionHeading eyebrow="Supporting services" title="Tax, accounting and technology" />
+          <div className="mt-12 grid gap-6 lg:grid-cols-2 [&>*:last-child]:lg:col-span-2">
+            {['tax-advisory', 'accounting-bookkeeping', 'it-services'].map((slug) => <OtherService key={slug} s={getService(slug)} />)}
           </div>
           <Link to="/services/business-setup" className="mt-6 flex items-center justify-between gap-4 rounded-xl border border-navy/10 bg-white px-6 py-4 text-sm text-body shadow-card hover:text-navy" data-testid="services-corporate-support">
             <span className="flex items-center gap-3"><Building2 className="h-4 w-4 shrink-0 text-navy" aria-hidden="true" /> <span><strong className="text-navy">{corporate.title}</strong> – business setup, licensing and PRO services, structured to be compliant from day one.</span></span>

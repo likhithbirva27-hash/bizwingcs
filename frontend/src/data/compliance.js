@@ -233,6 +233,7 @@ export const enquiryGroups = [
     label: 'Other services',
     options: [
       { value: 'tax-advisory', label: 'Tax Advisory' },
+      { value: 'accounting-bookkeeping', label: 'Accounting & Bookkeeping' },
       { value: 'it-services', label: 'IT & Cybersecurity' },
       { value: 'business-setup', label: 'Corporate support' },
       { value: 'other', label: 'Other' },

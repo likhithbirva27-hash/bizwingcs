@@ -5,14 +5,14 @@ export const pages = [
     path: '/',
     title: 'BizWing Corporate Services | AML & Compliance Consultants in the UAE',
     description:
-      'AML/CFT compliance consultants for regulated UAE businesses: risk assessments and policies, outsourced MLRO, KYC and screening, goAML reporting, training and audit readiness – with tax and IT support.',
+      'AML/CFT compliance consultants for regulated UAE businesses: risk assessments and policies, outsourced MLRO, KYC and screening, goAML reporting, training and audit readiness – with tax, accounting and IT support.',
   },
   {
     key: 'services',
     path: '/services',
     title: 'Our Services | BizWing Corporate Services UAE',
     description:
-      'AML/CFT compliance services for regulated UAE businesses, supported by tax advisory, IT and cybersecurity, and corporate support services.',
+      'AML/CFT compliance services for regulated UAE businesses, supported by tax advisory, accounting and bookkeeping, IT and cybersecurity, and corporate support services.',
   },
   {
     key: 'business-setup',
@@ -34,6 +34,13 @@ export const pages = [
     title: 'Corporate Tax & VAT Advisory in the UAE | BizWing',
     description:
       'UAE corporate tax and VAT registration, returns and planning, transfer pricing documentation, economic substance support and FTA audit assistance.',
+  },
+  {
+    key: 'accounting-bookkeeping',
+    path: '/services/accounting-bookkeeping',
+    title: 'Accounting & Bookkeeping Services in the UAE | BizWing',
+    description:
+      'Monthly bookkeeping, reconciliations, management accounts, year-end and audit support, and payroll for UAE businesses – records kept ready for VAT, corporate tax and AML review.',
   },
   {
     key: 'it-services',
