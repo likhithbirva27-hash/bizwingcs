@@ -8,8 +8,8 @@ export default function Industries() {
     <>
       <Seo page={pageMeta.industries} />
       <PageHero
-        title="Industries we serve"
-        intro="We work with regulated professions and growing companies across the UAE, adapting our setup, compliance, tax and IT support to the realities of each sector."
+        title="Who must comply"
+        intro="AML/CFT obligations in the UAE reach many sectors beyond banking. We help regulated businesses in each of these sectors understand what applies to them and put the right controls in place."
         crumbs={[{ label: 'Industries' }]}
         image="/images/dubai-business-district.jpg"
       />
@@ -18,7 +18,7 @@ export default function Industries() {
           {industries.map((i) => <IndustryTile key={i.title} industry={i} />)}
         </div>
       </section>
-      <CtaBand title="Don’t see your industry?" text="We support many other sectors too. Tell us about your business and we’ll explain how we can help." />
+      <CtaBand title="Not sure if your business is in scope?" text="Tell us about your activities and we’ll confirm your AML/CFT obligations and supervisor." to="/contact?service=aml-compliance" label="Book a free compliance consultation" />
     </>
   );
 }

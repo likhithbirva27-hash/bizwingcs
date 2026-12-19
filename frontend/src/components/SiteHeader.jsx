@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X, Phone } from 'lucide-react';
-import { services } from '../data/services.js';
+import { compliancePages, compliancePath } from '../data/compliance.js';
 import { site, telHref } from '../config/site.js';
 import { MegaMenu } from './MegaMenu.jsx';
 
@@ -10,20 +10,22 @@ const navLinkClass = ({ isActive }) => `py-2 text-[15px] font-medium transition-
 function MobileMenu({ onClose }) {
   const item = 'py-3 font-medium text-navy';
   return (
-    <div className="max-h-[calc(100svh-72px)] overflow-y-auto border-t border-navy/10 bg-white lg:hidden" data-testid="mobile-menu">
+    <div className="max-h-[calc(100svh-72px)] overflow-y-auto border-t border-navy/10 bg-white xl:hidden" data-testid="mobile-menu">
       <nav className="container-x flex flex-col py-4" aria-label="Mobile">
         <NavLink to="/" end onClick={onClose} className={item} data-testid="mobile-nav-home">Home</NavLink>
-        <NavLink to="/services" end onClick={onClose} className={item} data-testid="mobile-nav-services">Services</NavLink>
+        <NavLink to="/services/aml-compliance" end onClick={onClose} className={item} data-testid="mobile-nav-compliance">Compliance</NavLink>
         <div className="mb-2 ml-3 flex flex-col border-l-2 border-brand/30 pl-4">
-          {services.map((s) => (
-            <NavLink key={s.slug} to={`/services/${s.slug}`} onClick={onClose} className="py-2 text-sm text-body" data-testid={`mobile-nav-${s.slug}`}>{s.title}</NavLink>
+          {compliancePages.map((c) => (
+            <NavLink key={c.slug} to={compliancePath(c.slug)} onClick={onClose} className="py-2 text-sm text-body" data-testid={`mobile-nav-${c.slug}`}>{c.short}</NavLink>
           ))}
         </div>
+        <NavLink to="/services/tax-advisory" onClick={onClose} className={item} data-testid="mobile-nav-tax">Tax</NavLink>
+        <NavLink to="/services/it-services" onClick={onClose} className={item} data-testid="mobile-nav-it">IT & Cybersecurity</NavLink>
         <NavLink to="/industries" onClick={onClose} className={item} data-testid="mobile-nav-industries">Industries</NavLink>
         <NavLink to="/about" onClick={onClose} className={item} data-testid="mobile-nav-about">About</NavLink>
         <NavLink to="/contact" onClick={onClose} className={item} data-testid="mobile-nav-contact">Contact</NavLink>
         <div className="mt-4 flex flex-col gap-3">
-          <Link to="/contact" onClick={onClose} className="btn-primary" data-testid="mobile-book-consultation">Book a consultation</Link>
+          <Link to="/contact?service=aml-compliance" onClick={onClose} className="btn-primary" data-testid="mobile-book-consultation">Book a compliance consultation</Link>
           <a href={telHref} className="btn-outline" data-testid="mobile-call-link"><Phone className="h-4 w-4" /> {site.phone}</a>
         </div>
       </nav>
@@ -57,19 +59,21 @@ export default function SiteHeader() {
           <img src="/logo.svg" alt="BizWing Corporate Services" width="144" height="50" className="h-10 w-auto lg:h-[50px]" />
         </Link>
 
-        <nav className="hidden items-center gap-9 lg:flex" aria-label="Main">
+        <nav className="hidden items-center gap-7 xl:flex" aria-label="Main">
           <NavLink to="/" end className={navLinkClass} data-testid="nav-home">Home</NavLink>
-          <MegaMenu active={pathname.startsWith('/services')} />
+          <MegaMenu active={pathname.startsWith('/compliance') || pathname === '/services/aml-compliance'} />
+          <NavLink to="/services/tax-advisory" className={navLinkClass} data-testid="nav-tax">Tax</NavLink>
+          <NavLink to="/services/it-services" className={navLinkClass} data-testid="nav-it">IT & Cybersecurity</NavLink>
           <NavLink to="/industries" className={navLinkClass} data-testid="nav-industries">Industries</NavLink>
           <NavLink to="/about" className={navLinkClass} data-testid="nav-about">About</NavLink>
           <NavLink to="/contact" className={navLinkClass} data-testid="nav-contact">Contact</NavLink>
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link to="/contact" className="btn-primary hidden px-6 py-3 sm:inline-flex" data-testid="header-book-consultation">Book a consultation</Link>
+          <Link to="/contact?service=aml-compliance" className="btn-primary hidden px-6 py-3 sm:inline-flex" data-testid="header-book-consultation">Book a compliance consultation</Link>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-mist lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-mist xl:hidden"
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((o) => !o)}

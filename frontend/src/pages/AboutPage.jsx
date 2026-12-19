@@ -3,38 +3,37 @@ import { Seo } from '../components/Seo.jsx';
 import { SectionHeading, Photo, LinePattern } from '../components/Primitives.jsx';
 import { PageHero, CtaBand } from '../components/Sections.jsx';
 import { pageMeta } from '../data/seo.js';
-import { site } from '../config/site.js';
 
 const values = [
-  { icon: ShieldCheck, title: 'Integrity', text: 'We give honest advice, even when it is not what you hoped to hear, and we do what we say.' },
-  { icon: Lightbulb, title: 'Clarity', text: 'Plain-English explanations, clear quotes and no surprises along the way.' },
-  { icon: LockKeyhole, title: 'Confidentiality', text: 'Your information is handled discreetly and shared only where required to deliver our work.' },
-  { icon: Zap, title: 'Responsiveness', text: 'Prompt replies and proactive updates, so you always know where things stand.' },
+  { icon: ShieldCheck, title: 'Integrity', text: 'Honest assessments of your compliance position, even when the findings are uncomfortable.' },
+  { icon: Lightbulb, title: 'Clarity', text: 'Obligations explained in plain English, with clear priorities and written quotes.' },
+  { icon: LockKeyhole, title: 'Confidentiality', text: 'Customer data, reports and findings handled with strict discretion.' },
+  { icon: Zap, title: 'Responsiveness', text: 'Prompt support when an escalation, deadline or inspection request lands.' },
 ];
 
 const reasons = [
-  { icon: Users2, title: 'One coordinated team', text: 'Setup, compliance, tax and IT delivered together, not by separate vendors.' },
-  { icon: Landmark, title: 'Grounded in UAE practice', text: 'Advice shaped by how UAE authorities and regulators actually operate.' },
-  { icon: FileText, title: 'Written quotes up front', text: 'Transparent pricing agreed before any work begins.' },
-  { icon: LifeBuoy, title: 'Support after launch', text: 'We stay with you long after your licence is issued.' },
+  { icon: Users2, title: 'Practitioner-led', text: 'Advice from people who build and run AML/CFT programmes in practice.' },
+  { icon: Landmark, title: 'Risk-based and proportionate', text: 'Controls sized to your business, not copied from a generic template.' },
+  { icon: FileText, title: 'Inspection-ready evidence', text: 'Documentation and records designed to hold up when your supervisor asks.' },
+  { icon: LifeBuoy, title: 'One partner beyond compliance', text: 'Tax, IT and corporate support from the same team when you need it.' },
 ];
 
 export default function AboutPage() {
   return (
     <>
       <Seo page={pageMeta.about} />
-      <PageHero title="About BizWing" intro={`${site.tagline} A UAE corporate services firm helping founders and businesses set up, stay compliant and run smoothly.`} crumbs={[{ label: 'About' }]} image="/images/team-meeting.jpg" />
+      <PageHero title="About BizWing" intro="A compliance-led advisory practice helping regulated UAE businesses meet their AML/CFT obligations – with supporting tax and IT services." crumbs={[{ label: 'About' }]} image="/images/team-meeting.jpg" />
 
       <section className="section">
         <div className="container-x grid gap-14 lg:grid-cols-2 lg:items-center lg:gap-20">
           <div>
-            <SectionHeading eyebrow="Who we are" title="A UAE corporate services firm built around your business" />
+            <SectionHeading eyebrow="Who we are" title="A compliance-led advisory practice" />
             <div className="mt-6 max-w-[65ch] space-y-4 text-base leading-relaxed text-body md:text-lg">
-              <p>BizWing Corporate Services is a UAE-based firm helping founders and businesses set up, stay compliant and run smoothly. We bring business setup, AML compliance, tax advisory and IT services together under one roof, so our clients have a single, accountable partner for the essentials of operating in the UAE.</p>
-              <p>Whether you are forming your first company, preparing for a regulatory inspection or putting the right technology in place for a growing team, we focus on getting it right, explaining it clearly and keeping you moving.</p>
+              <p>BizWing Corporate Services is a UAE-based advisory practice focused on AML/CFT compliance. We help regulated businesses understand their obligations, build risk-based programmes and keep the evidence that shows those programmes work.</p>
+              <p>Because compliance touches everything from data security to tax filings, we also support clients with tax advisory, IT and cybersecurity, and corporate support – so a regulated business can rely on one partner for the essentials.</p>
             </div>
           </div>
-          <Photo src="/images/dubai-towers.jpg" alt="Modern Dubai business towers" className="aspect-[4/3] shadow-card" />
+          <Photo src="/images/screening-review.jpg" alt="Compliance adviser reviewing reports" className="aspect-[4/3] shadow-card" />
         </div>
       </section>
 
@@ -44,13 +43,13 @@ export default function AboutPage() {
             <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-brand" />
             <span className="icon-tile"><Target className="h-6 w-6" aria-hidden="true" /></span>
             <div className="mt-6"><p className="eyebrow">Our mission</p></div>
-            <p className="mt-4 font-heading text-2xl font-bold leading-snug text-navy">To make starting, running and protecting a business in the UAE simpler, more transparent and more secure for every client we serve.</p>
+            <p className="mt-4 font-heading text-2xl font-bold leading-snug text-navy">To help regulated UAE businesses meet their AML/CFT obligations with programmes that are proportionate, practical and ready for scrutiny.</p>
           </div>
           <div className="on-dark relative isolate overflow-hidden rounded-2xl bg-navy p-8 shadow-card sm:p-12" data-testid="about-vision">
             <LinePattern className="-z-10 text-white/[0.05]" />
             <span className="inline-flex h-12 w-12 items-center justify-center rounded-[10px] bg-white/10 text-white"><Telescope className="h-6 w-6" aria-hidden="true" /></span>
             <div className="mt-6"><p className="eyebrow eyebrow-light">Our vision</p></div>
-            <p className="mt-4 font-heading text-2xl font-bold leading-snug text-white">To be the partner UAE businesses rely on for clear, compliant and dependable corporate services at every stage of growth.</p>
+            <p className="mt-4 font-heading text-2xl font-bold leading-snug text-white">To be the compliance partner regulated UAE businesses trust to keep them inspection-ready as rules and risks evolve.</p>
           </div>
         </div>
       </section>
@@ -58,7 +57,7 @@ export default function AboutPage() {
       <section className="section on-dark relative isolate overflow-hidden bg-ink">
         <LinePattern className="-z-10 text-white/[0.04]" />
         <div className="container-x">
-          <SectionHeading light eyebrow="Why clients choose us" title="Joined-up support, not a list of separate vendors" />
+          <SectionHeading light eyebrow="Why clients choose us" title="Compliance support that stands up to scrutiny" />
           <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {reasons.map((r) => (
               <li key={r.title} className="rounded-2xl border border-white/10 bg-white/[0.04] p-6" data-testid="about-reason">
@@ -86,7 +85,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <CtaBand title="Let’s talk about your plans" />
+      <CtaBand title="Let’s review your compliance position" to="/contact?service=aml-compliance" label="Book a free compliance consultation" text="A short, confidential conversation about your obligations and where to start." />
     </>
   );
 }

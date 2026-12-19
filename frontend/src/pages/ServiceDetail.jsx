@@ -9,7 +9,7 @@ import { pageMeta } from '../data/seo.js';
 import { site, telHref, waHref } from '../config/site.js';
 import NotFound from './NotFound.jsx';
 
-function HelpBox({ s }) {
+export function HelpBox({ s }) {
   return (
     <div className="on-dark relative overflow-hidden rounded-2xl bg-navy p-7 text-white shadow-lift" data-testid="service-help-box">
       <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-brand" />
@@ -80,6 +80,19 @@ export default function ServiceDetail() {
                 </div>
               ))}
             </div>
+
+            {s.extra && (
+              <div id={s.extra.id} className="scroll-mt-28 mt-20 rounded-2xl border border-navy/10 bg-mist p-8 sm:p-10" data-testid="service-extra">
+                <p className="eyebrow">Supporting compliance</p>
+                <h2 className="mt-4 text-2xl font-extrabold sm:text-3xl">{s.extra.title}</h2>
+                <p className="mt-4 max-w-[70ch] text-[15px] leading-relaxed text-body md:text-base">{s.extra.text}</p>
+                <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                  {s.extra.points.map((pt) => (
+                    <li key={pt} className="flex gap-3 text-[15px] text-navy"><BadgeCheck className="h-5 w-5 shrink-0 text-brand" aria-hidden="true" /> {pt}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             <h2 className="h2 mt-20">Who it’s for</h2>
             <ul className="mt-8 grid gap-4 sm:grid-cols-2" data-testid="who-for-list">

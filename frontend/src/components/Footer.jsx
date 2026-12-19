@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Clock, Linkedin, Instagram, Facebook, Twitter, ArrowUp } from 'lucide-react';
 import { site, telHref, mailHref, waHref } from '../config/site.js';
-import { services } from '../data/services.js';
+import { compliancePages, compliancePath } from '../data/compliance.js';
 import { WhatsAppIcon } from './WhatsApp.jsx';
 
 const socialIcons = { linkedin: Linkedin, instagram: Instagram, facebook: Facebook, x: Twitter };
@@ -24,7 +24,7 @@ export default function Footer() {
 
   return (
     <footer className="on-dark bg-ink text-slate-300" data-testid="site-footer">
-      <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.2fr_1.4fr] lg:py-20">
+      <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1.1fr_1fr_0.8fr_1.3fr] lg:gap-10 lg:py-20">
         <div>
           <img src="/logo-white.svg" alt="BizWing Corporate Services" width="180" height="63" className="h-12 w-auto" loading="lazy" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed text-slate-300">{site.shortDescription}</p>
@@ -44,19 +44,28 @@ export default function Footer() {
         </div>
 
         <div>
-          <FooterHeading>Quick links</FooterHeading>
+          <FooterHeading>Compliance</FooterHeading>
           <ul className="space-y-3">
-            {quickLinks.map(([label, to]) => (
-              <li key={to}><Link to={to} className={linkCls} data-testid={`footer-link-${label.toLowerCase()}`}>{label}</Link></li>
+            {compliancePages.map((c) => (
+              <li key={c.slug}><Link to={compliancePath(c.slug)} className={linkCls} data-testid={`footer-compliance-${c.slug}`}>{c.short}</Link></li>
             ))}
           </ul>
         </div>
 
         <div>
-          <FooterHeading>Services</FooterHeading>
+          <FooterHeading>Other services</FooterHeading>
           <ul className="space-y-3">
-            {services.map((s) => (
-              <li key={s.slug}><Link to={`/services/${s.slug}`} className={linkCls} data-testid={`footer-service-${s.slug}`}>{s.title}</Link></li>
+            {[['tax-advisory', 'Tax Advisory'], ['it-services', 'IT & Cybersecurity'], ['business-setup', 'Corporate support']].map(([slug, label]) => (
+              <li key={slug}><Link to={`/services/${slug}`} className={linkCls} data-testid={`footer-service-${slug}`}>{label}</Link></li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <FooterHeading>Quick links</FooterHeading>
+          <ul className="space-y-3">
+            {quickLinks.map(([label, to]) => (
+              <li key={to}><Link to={to} className={linkCls} data-testid={`footer-link-${label.toLowerCase()}`}>{label}</Link></li>
             ))}
           </ul>
         </div>

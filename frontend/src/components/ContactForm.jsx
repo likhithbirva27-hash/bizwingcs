@@ -2,9 +2,9 @@ import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { CheckCircle2, AlertCircle, Loader2, Send } from 'lucide-react';
 import { site } from '../config/site.js';
-import { services } from '../data/services.js';
+import { enquiryGroups } from '../data/compliance.js';
 
-const serviceOptions = [...services.map((s) => ({ value: s.slug, label: s.title })), { value: 'other', label: 'Other' }];
+const serviceOptions = enquiryGroups.flatMap((g) => g.options);
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 function validate(v) {
@@ -129,7 +129,11 @@ export function ContactForm() {
       <Field id="service" label="Service of interest" error={errors.service} required>
         <select id="service" name="service" className={cls('service')} value={values.service} onChange={set('service')} {...aria('service')} data-testid="contact-service-select">
           <option value="">Select a service</option>
-          {serviceOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+          {enquiryGroups.map((g) => (
+            <optgroup key={g.label} label={g.label}>
+              {g.options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+            </optgroup>
+          ))}
         </select>
       </Field>
       <Field id="message" label="How can we help?" error={errors.message} required>

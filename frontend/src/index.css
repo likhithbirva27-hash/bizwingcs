@@ -21,7 +21,7 @@
   .eyebrow-light::before { @apply bg-brand; }
   .h2 { @apply font-heading font-extrabold text-navy; font-size: clamp(1.85rem, 1.3rem + 1.9vw, 2.8rem); line-height: 1.12; letter-spacing: -0.02em; }
   .lead { @apply max-w-[70ch] text-base leading-relaxed text-body md:text-lg; }
-  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-[background-color,color,transform,box-shadow] duration-200 hover:-translate-y-0.5 active:translate-y-0; }
+  .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 py-3 text-sm font-semibold transition-[background-color,color,transform,box-shadow] duration-200 hover:-translate-y-0.5 active:translate-y-0; }
   .btn-primary { @apply btn bg-brand text-white shadow-[0_8px_20px_-8px_rgba(228,30,47,0.6)] hover:bg-[#c81a29]; }
   .btn-outline { @apply btn border border-navy/20 bg-white text-navy hover:border-navy hover:bg-navy hover:text-white; }
   .btn-ghost-light { @apply btn border border-white/40 text-white hover:bg-white hover:text-navy; }

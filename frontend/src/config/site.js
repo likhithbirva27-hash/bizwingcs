@@ -8,7 +8,7 @@ export const site = {
   legalName: 'BizWing Corporate Services FZ L.L.C.',
   tagline: 'Formation. Compliance. Confidence.',
   shortDescription:
-    'A UAE corporate services firm helping founders and businesses set up, stay compliant and run smoothly – business setup, AML compliance, tax advisory and IT services under one roof.',
+    'A UAE compliance-led advisory practice helping regulated businesses build, run and evidence AML/CFT programmes – with supporting tax, IT and corporate services.',
 
   // Live website address, no trailing slash. Used for sitemap.xml, robots.txt, canonical and Open Graph tags.
   domain: 'https://www.yourdomain.com',

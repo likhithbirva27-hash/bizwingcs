@@ -8,15 +8,15 @@ import {
 export const services = [
   {
     slug: 'business-setup',
-    title: 'Business Setup & Management',
-    menuLine: 'Mainland, free zone and offshore formation',
-    subsHeading: 'Business setup services',
+    title: 'Corporate Support Services',
+    menuLine: 'Business setup, licensing and PRO services',
+    subsHeading: 'What our corporate support covers',
     icon: Building2,
     image: '/images/dubai-business-district.jpg',
     summary:
-      'Company formation across mainland, free zone and offshore jurisdictions, plus the licences, visas, PRO work and governance that keep your company in good standing.',
+      'Business setup, licensing, PRO, visa and governance support – structured so your company starts compliant from day one and stays in good standing.',
     intro:
-      'Setting up in the UAE involves choosing the right jurisdiction, selecting the correct business activities and working through several government authorities. We guide you through every decision, prepare and submit the paperwork, and stay with you after launch so renewals, amendments, visas and governance filings never fall behind.',
+      'The right structure, licence activities and ownership records make compliance far simpler later. We support formation across mainland, free zone and offshore jurisdictions with your future AML, tax and reporting obligations in mind, then keep renewals, amendments, UBO filings and governance records up to date.',
     subs: [
       { icon: Building2, title: 'Company formation', text: 'Mainland, free zone and offshore company formation, matched to your activities, ownership structure and growth plans.' },
       { icon: FileCheck, title: 'Trade licences', text: 'Trade licence issue, annual renewal and amendments, including changes to activities, shareholders, name or address.' },
@@ -127,15 +127,26 @@ export const services = [
   },
   {
     slug: 'it-services',
-    title: 'IT Services',
-    menuLine: 'Setup, security, cloud and managed support',
+    title: 'IT & Cybersecurity',
+    menuLine: 'Secure systems, data protection and managed support',
     subsHeading: 'What our IT team delivers',
+    extra: {
+      id: 'data-protection',
+      title: 'Data protection and secure record keeping for compliance',
+      text: 'Regulated businesses must keep customer due diligence, screening and reporting records secure, confidential and retrievable when a supervisor asks. We help you put the technology behind those obligations in place.',
+      points: [
+        'Access controls so only authorised staff can view sensitive customer files',
+        'Encrypted storage and secure sharing of KYC documents',
+        'Reliable backups and retention settings aligned with your record-keeping policy',
+        'Audit trails and device security that support confidentiality',
+      ],
+    },
     icon: Laptop,
     image: '/images/it-infrastructure.jpg',
     summary:
-      'Everything a growing company needs to run reliably – email, devices, networks, security, cloud, CCTV and access control, managed support and a professional website.',
+      'Secure IT that protects customer data and supports your compliance – secure record keeping, business email, devices, networks, backups, cloud and managed support.',
     intro:
-      'Reliable technology is part of running a professional business. Whether you are opening a new office or tidying up systems that have grown over time, we set up and look after your IT so your team can work securely from day one, with a single point of contact when anything needs attention.',
+      'Regulated businesses hold sensitive customer and transaction data, and supervisors expect it to be protected and retrievable. Whether you are opening a new office or tightening systems that have grown over time, we set up and look after your IT so your team works securely, with a single point of contact when anything needs attention.',
     subs: [
       { icon: Globe, title: 'IT setup for new companies', text: 'Domain registration, business email on Microsoft 365 or Google Workspace, and laptops ready to use.' },
       { icon: Wifi, title: 'Network, Wi-Fi & firewall', text: 'Secure, reliable office networks with properly configured Wi-Fi and firewalls.' },

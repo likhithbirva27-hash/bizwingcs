@@ -22,7 +22,7 @@ Open **`src/config/site.js`** and replace every placeholder:
 | `social` | Full profile URLs. Leave empty to hide an icon |
 | `web3formsAccessKey` | See step 2 |
 
-Other content: services and FAQs in `src/data/services.js`, industries in `src/data/industries.js`, page titles/meta descriptions in `src/data/seo.js`. Privacy Policy and Terms (`src/pages/Privacy.jsx`, `src/pages/Terms.jsx`) are **templates – have them reviewed by a legal adviser** and replace `[DATE]`.
+Other content: compliance pages, the "AML obligations at a glance" checklist, the approach steps and the contact-form service list in `src/data/compliance.js`; tax, IT, corporate support and the compliance hub in `src/data/services.js`; regulated sectors in `src/data/industries.js`; page titles/meta descriptions in `src/data/seo.js` (new pages must also be added there to appear in the sitemap). Testimonials go in `testimonials` in `src/config/site.js` – the section stays hidden while the list is empty. Privacy Policy and Terms (`src/pages/Privacy.jsx`, `src/pages/Terms.jsx`) are **templates – have them reviewed by a legal adviser** and replace `[DATE]`.
 
 ## 2. Connect the enquiry form (Web3Forms)
 

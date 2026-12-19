@@ -19,6 +19,12 @@ Build a professional, mobile-first marketing website for BizWing Corporate Servi
 - Split home hero with layered photo + floating card, overlapping trust strip, larger service cards, Why BizWing + highlight panel, timeline process, industry tiles, config-driven testimonials (hidden when empty), two-column FAQ with smooth accordion, deep-navy CTA band
 - Service pages: hero CTAs, sticky help box, proper sub-service headings, related services; About mission/vision + why band; Contact redesign + success state; footer red divider + back-to-top; WhatsApp "Chat with us" label
 
+## Compliance-first repositioning (2026-12-19)
+- Home retitled "AML & Compliance Consultants in the UAE"; compliance-first hero, trust strip, obligations checklist, 6 compliance cards, who must comply, Assess/Design/Implement/Monitor, supporting services, compliance FAQ, health-check CTA
+- Nav: Home · Compliance (mega-menu of 6 pages + hub) · Tax · IT & Cybersecurity · Industries · About · Contact
+- /services/aml-compliance hub + 6 /compliance/* pages (data in src/data/compliance.js), all in sitemap
+- Business setup retitled Corporate Support Services (footer + Services page only); IT renamed IT & Cybersecurity with data-protection section; About/Industries/footer/contact dropdown reworked
+
 ## Backlog
 - P1: Real contact details, Web3Forms key, map URL, domain (client)
 - P2: Legal review of Privacy/Terms; analytics (needs privacy update); Arabic version

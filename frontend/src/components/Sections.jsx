@@ -5,13 +5,17 @@ import { site, telHref, mailHref, waHref } from '../config/site.js';
 import { WhatsAppIcon } from './WhatsApp.jsx';
 import { LinePattern, SectionHeading } from './Primitives.jsx';
 
-export function HeroActions({ to = '/contact', label = 'Book a free consultation' }) {
+export function HeroActions({ to = '/contact', label = 'Book a free consultation', secondary }) {
   return (
     <>
       <Link to={to} className="btn-primary px-7 py-3.5" data-testid="hero-primary-cta">{label} <ArrowRight className="h-4 w-4" /></Link>
+      {secondary ? (
+        <Link to={secondary.to} className="btn-ghost-light px-7 py-3.5" data-testid="hero-secondary-cta">{secondary.label}</Link>
+      ) : (
       <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-ghost-light px-7 py-3.5" data-testid="hero-whatsapp-cta">
         <WhatsAppIcon className="h-4 w-4" /> WhatsApp us
       </a>
+      )}
     </>
   );
 }
@@ -41,13 +45,13 @@ export function PageHero({ title, intro, crumbs = [], image, actions }) {
         <h1 className="fade-in-2 mt-6 max-w-4xl text-[clamp(2.25rem,1.5rem+2.8vw,3.75rem)] font-extrabold leading-[1.06] tracking-[-0.02em] text-white" data-testid="page-title">{title}</h1>
         <span className="mt-7 block h-1 w-16 rounded-full bg-brand" aria-hidden="true" />
         {intro && <p className="fade-in-3 mt-7 max-w-[62ch] text-base leading-relaxed text-slate-200 md:text-lg">{intro}</p>}
-        {actions && <div className="fade-in-3 mt-9 flex flex-col gap-3 sm:flex-row">{actions}</div>}
+        {actions && <div className="fade-in-3 mt-9 flex flex-col flex-wrap gap-3 sm:flex-row">{actions}</div>}
       </div>
     </section>
   );
 }
 
-export function CtaBand({ title = 'Ready to get started?', text = 'Book a free, no-obligation consultation and get a clear plan for your business.', to = '/contact', label = 'Book a free consultation' }) {
+export function CtaBand({ title = 'Ready to get started?', text = 'Book a free, no-obligation consultation and get a clear plan for your business.', to = '/contact', label = 'Book a free consultation', secondary }) {
   return (
     <section className="on-dark relative isolate overflow-hidden bg-ink py-16 lg:py-24" data-testid="cta-band">
       <LinePattern className="-z-10 text-white/[0.04]" />
@@ -58,9 +62,13 @@ export function CtaBand({ title = 'Ready to get started?', text = 'Book a free, 
           <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-slate-300 md:text-lg">{text}</p>
         </div>
         <div className="lg:justify-self-end">
-          <div className="flex flex-col gap-3 sm:flex-row">
+          <div className="flex flex-col flex-wrap gap-3 sm:flex-row">
             <Link to={to} className="btn-primary px-7 py-3.5" data-testid="cta-band-primary">{label} <ArrowRight className="h-4 w-4" /></Link>
-            <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-ghost-light px-7 py-3.5" data-testid="cta-band-whatsapp"><WhatsAppIcon className="h-4 w-4" /> WhatsApp us</a>
+            {secondary ? (
+              <Link to={secondary.to} className="btn-ghost-light px-7 py-3.5" data-testid="cta-band-secondary">{secondary.label}</Link>
+            ) : (
+              <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-ghost-light px-7 py-3.5" data-testid="cta-band-whatsapp"><WhatsAppIcon className="h-4 w-4" /> WhatsApp us</a>
+            )}
           </div>
           <div className="mt-6 flex flex-col gap-3 text-sm text-slate-300 sm:flex-row sm:gap-7">
             <a href={telHref} className="inline-flex items-center gap-2 hover:text-white" data-testid="cta-band-phone"><Phone className="h-4 w-4 text-brand" aria-hidden="true" /> {site.phone}</a>

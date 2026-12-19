@@ -1,7 +1,9 @@
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout.jsx';
-import Home from './pages/HomePage.jsx';
-import Services from './pages/Services.jsx';
+import Home from './pages/HomeCompliance.jsx';
+import ComplianceHub from './pages/ComplianceHub.jsx';
+import CompliancePage from './pages/CompliancePage.jsx';
+import Services from './pages/ServicesPage.jsx';
 import ServicePage from './pages/ServiceDetail.jsx';
 import Industries from './pages/Industries.jsx';
 import About from './pages/AboutPage.jsx';
@@ -16,7 +18,9 @@ export default function App() {
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/services/aml-compliance" element={<ComplianceHub />} />
         <Route path="/services/:slug" element={<ServicePage />} />
+        <Route path="/compliance/:slug" element={<CompliancePage />} />
         <Route path="/industries" element={<Industries />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
