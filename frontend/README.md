@@ -1,70 +1,70 @@
-# Getting Started with Create React App
+# BizWing Corporate Services – Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fast, static marketing website built with **React + Vite + Tailwind CSS**. No backend, no database, no login – `npm run build` produces a self-contained `dist/` folder you can upload to any web host.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 1. Set your business details (one file)
 
-### `npm start`
+Open **`src/config/site.js`** and replace every placeholder:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Setting | What to enter |
+|---|---|
+| `legalName` | Company legal name shown in the footer |
+| `domain` | Your live website address, e.g. `https://www.bizwing.ae` (no trailing slash). Used for sitemap, robots.txt, canonical and social-share tags |
+| `phone` | `[PHONE]` → e.g. `+971 4 123 4567` |
+| `whatsapp` | `[WHATSAPP NUMBER]` → **digits only** with country code, e.g. `971501234567` |
+| `email` | `[EMAIL]` |
+| `address` | `[OFFICE ADDRESS, Dubai, UAE]` |
+| `workingHours` | e.g. `Mon–Fri, 9:00 am – 6:00 pm` |
+| `tradeLicence` | `[TRADE LICENCE NO.]` |
+| `mapEmbedUrl` | Google Maps → Share → *Embed a map* → copy only the `src="…"` URL. Empty = placeholder box |
+| `social` | Full profile URLs. Leave empty to hide an icon |
+| `web3formsAccessKey` | See step 2 |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Other content: services and FAQs in `src/data/services.js`, industries in `src/data/industries.js`, page titles/meta descriptions in `src/data/seo.js`. Privacy Policy and Terms (`src/pages/Privacy.jsx`, `src/pages/Terms.jsx`) are **templates – have them reviewed by a legal adviser** and replace `[DATE]`.
 
-### `npm test`
+## 2. Connect the enquiry form (Web3Forms)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Go to <https://web3forms.com>, enter the email address that should receive enquiries and click **Create Access Key**.
+2. Copy the key from the email you receive and paste it into `web3formsAccessKey` in `src/config/site.js`.
+3. Rebuild and upload. Until a key is set, the form validates normally but shows a friendly “not connected yet” message instead of sending.
 
-### `npm run build`
+Spam protection: a hidden honeypot field (`botcheck`) silently drops bot submissions. You can optionally enable hCaptcha / domain restrictions in your Web3Forms dashboard.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 3. Build
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Requires Node.js 18+.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm install
+npm run dev      # local preview at http://localhost:3000
+npm run build    # creates the dist/ folder
+```
 
-### `npm run eject`
+The build also generates, from your config:
+- `dist/sitemap.xml` and `dist/robots.txt` (using `domain`)
+- a pre-filled HTML file per page (e.g. `dist/about/index.html`) with its own title, meta description and Open Graph tags, so search engines and link previews see the right information
+- `dist/404.html`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 4. Upload to hosting
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Upload **the contents of `dist/`** (not the folder itself) to your web root:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **cPanel / Apache shared hosting:** upload into `public_html/`. The included `.htaccess` handles clean URLs. Make sure hidden files are shown so `.htaccess` is uploaded.
+- **Netlify:** drag-and-drop `dist/` or connect the repo (build command `npm run build`, publish directory `dist`). `_redirects` is included.
+- **Vercel:** import the project; `vercel.json` is included.
+- **Other static hosts:** configure all unknown routes to serve `/index.html`.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 5. Replacing images and logo
 
-## Learn More
+- Photos live in `public/images/` – replace a file with one of the same name to swap it (landscape, ~1600 px wide, JPG). Current photos are royalty-free stock from Unsplash/Pexels.
+- Logos: `public/logo.svg` (navy), `public/logo-white.svg` (footer), `public/favicon.svg` (BW mark).
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Defaults chosen (please review)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Working hours, map and social links are placeholders/empty until you fill them in.
+- The `domain` placeholder is `https://www.yourdomain.com` (a valid URL is needed for the sitemap).
+- Tax FAQs mention the published UAE VAT thresholds (AED 375,000 mandatory / AED 187,500 voluntary) – re-check before launch in case rules change.
+- No analytics or cookies are included; the Privacy Policy says so. Update it if you add analytics.
+- Phone field is pre-filled with `+971`; validation requires at least 9 digits.

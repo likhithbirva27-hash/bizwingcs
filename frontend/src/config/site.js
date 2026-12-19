@@ -1,0 +1,46 @@
+// ============================================================
+// BizWing website – ALL business details live in this one file.
+// Replace every [PLACEHOLDER] below, then run `npm run build`.
+// ============================================================
+
+export const site = {
+  name: 'BizWing Corporate Services',
+  legalName: 'BizWing Corporate Services FZ L.L.C.',
+  tagline: 'Formation. Compliance. Confidence.',
+  shortDescription:
+    'A UAE corporate services firm helping founders and businesses set up, stay compliant and run smoothly – business setup, AML compliance, tax advisory and IT services under one roof.',
+
+  // Live website address, no trailing slash. Used for sitemap.xml, robots.txt, canonical and Open Graph tags.
+  domain: 'https://www.yourdomain.com',
+
+  // Contact details (shown exactly as typed)
+  phone: '[PHONE]',
+  // WhatsApp: digits only incl. country code, e.g. 971501234567
+  whatsapp: '[WHATSAPP NUMBER]',
+  whatsappMessage: 'Hello BizWing, I would like to book a consultation.',
+  email: '[EMAIL]',
+  address: '[OFFICE ADDRESS, Dubai, UAE]',
+  workingHours: '[WORKING HOURS, e.g. Mon–Fri, 9:00 am – 6:00 pm]',
+  tradeLicence: '[TRADE LICENCE NO.]',
+
+  // Google Maps > Share > Embed a map > copy only the src="..." URL. Leave empty to show a placeholder.
+  mapEmbedUrl: '',
+
+  // Social profile URLs. Leave a value empty to hide that icon.
+  social: {
+    linkedin: '',
+    instagram: '',
+    facebook: '',
+    x: '',
+  },
+
+  // Web3Forms access key (free at https://web3forms.com). Enquiries are emailed to the address you register there.
+  web3formsAccessKey: 'YOUR_WEB3FORMS_ACCESS_KEY',
+
+  // Image used when pages are shared on social media / WhatsApp
+  ogImage: '/images/hero-dubai-skyline.jpg',
+};
+
+export const telHref = `tel:${site.phone.replace(/[^\d+]/g, '')}`;
+export const mailHref = `mailto:${site.email}`;
+export const waHref = `https://wa.me/${site.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(site.whatsappMessage)}`;

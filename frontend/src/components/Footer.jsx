@@ -1,0 +1,89 @@
+import { Link } from 'react-router-dom';
+import { Phone, Mail, MapPin, Clock, Linkedin, Instagram, Facebook, Twitter } from 'lucide-react';
+import { site, telHref, mailHref, waHref } from '../config/site.js';
+import { services } from '../data/services.js';
+import { WhatsAppIcon } from './WhatsApp.jsx';
+
+const socialIcons = { linkedin: Linkedin, instagram: Instagram, facebook: Facebook, x: Twitter };
+
+const quickLinks = [
+  ['Home', '/'],
+  ['Services', '/services'],
+  ['Industries', '/industries'],
+  ['About', '/about'],
+  ['Contact', '/contact'],
+];
+
+function FooterHeading({ children }) {
+  return <h2 className="mb-5 font-heading text-sm font-bold uppercase tracking-[0.14em] text-white">{children}</h2>;
+}
+
+export default function Footer() {
+  const socials = Object.entries(site.social).filter(([, url]) => url);
+  const linkCls = 'text-sm text-slate-300 transition-colors hover:text-white';
+
+  return (
+    <footer className="on-dark bg-ink text-slate-300" data-testid="site-footer">
+      <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.2fr_1.4fr]">
+        <div>
+          <img src="/logo-white.svg" alt="BizWing Corporate Services" width="180" height="63" className="h-12 w-auto" loading="lazy" />
+          <p className="mt-6 max-w-xs text-sm leading-relaxed text-slate-300">{site.shortDescription}</p>
+          <p className="mt-4 font-heading text-sm font-bold text-white">{site.tagline}</p>
+          {socials.length > 0 && (
+            <div className="mt-6 flex gap-3">
+              {socials.map(([key, url]) => {
+                const Icon = socialIcons[key];
+                return (
+                  <a key={key} href={url} target="_blank" rel="noopener noreferrer" aria-label={key} data-testid={`footer-social-${key}`} className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 hover:border-white hover:text-white">
+                    <Icon className="h-4 w-4" />
+                  </a>
+                );
+              })}
+            </div>
+          )}
+        </div>
+
+        <div>
+          <FooterHeading>Quick links</FooterHeading>
+          <ul className="space-y-3">
+            {quickLinks.map(([label, to]) => (
+              <li key={to}><Link to={to} className={linkCls} data-testid={`footer-link-${label.toLowerCase()}`}>{label}</Link></li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <FooterHeading>Services</FooterHeading>
+          <ul className="space-y-3">
+            {services.map((s) => (
+              <li key={s.slug}><Link to={`/services/${s.slug}`} className={linkCls} data-testid={`footer-service-${s.slug}`}>{s.title}</Link></li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <FooterHeading>Contact</FooterHeading>
+          <ul className="space-y-4 text-sm">
+            <li className="flex gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={telHref} className={linkCls} data-testid="footer-phone">{site.phone}</a></li>
+            <li className="flex gap-3"><WhatsAppIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={waHref} target="_blank" rel="noopener noreferrer" className={linkCls} data-testid="footer-whatsapp">WhatsApp: {site.whatsapp}</a></li>
+            <li className="flex gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={mailHref} className={`${linkCls} break-all`} data-testid="footer-email">{site.email}</a></li>
+            <li className="flex gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><span>{site.address}</span></li>
+            <li className="flex gap-3"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><span>{site.workingHours}</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10">
+        <div className="container-x flex flex-col gap-3 pb-24 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+          <p data-testid="footer-copyright">
+            © {new Date().getFullYear()} {site.legalName.replace(/\.$/, '')}. All rights reserved. · Trade Licence No. {site.tradeLicence}
+          </p>
+          <div className="flex gap-5">
+            <Link to="/privacy-policy" className="hover:text-white" data-testid="footer-privacy-link">Privacy Policy</Link>
+            <Link to="/terms" className="hover:text-white" data-testid="footer-terms-link">Terms of Use</Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
