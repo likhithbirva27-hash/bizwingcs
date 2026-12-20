@@ -39,7 +39,7 @@ function jsonLd() {
     image: base + site.ogImage,
     telephone: site.phone,
     email: site.email,
-    address: { '@type': 'PostalAddress', streetAddress: site.address, addressLocality: 'Dubai', addressCountry: 'AE' },
+    address: { '@type': 'PostalAddress', streetAddress: site.address, addressLocality: site.city || 'Dubai', addressCountry: 'AE' },
     areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
     ...(sameAs.length ? { sameAs } : {}),
   };

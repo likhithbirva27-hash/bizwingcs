@@ -14,12 +14,14 @@ export const site = {
   domain: 'https://www.yourdomain.com',
 
   // Contact details (shown exactly as typed)
-  phone: '[PHONE]',
+  phone: '+971 50 781 3620',
   // WhatsApp: digits only incl. country code, e.g. 971501234567
   whatsapp: '[WHATSAPP NUMBER]',
   whatsappMessage: 'Hello BizWing, I would like to book a consultation.',
-  email: '[EMAIL]',
-  address: '[OFFICE ADDRESS, Dubai, UAE]',
+  email: 'info@bizwingcs.com',
+  address: 'BC-893961, 26th Floor, Amber Gem Tower, Ajman, UAE',
+  // Emirate/city used in search-engine business data
+  city: 'Ajman',
   workingHours: '[WORKING HOURS, e.g. Mon–Fri, 9:00 am – 6:00 pm]',
   tradeLicence: '[TRADE LICENCE NO.]',
 
