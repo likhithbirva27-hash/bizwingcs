@@ -40,7 +40,7 @@ export function MegaMenu({ active }) {
         aria-haspopup="true"
         onClick={() => setOpen((o) => !o)}
         data-testid="nav-services-dropdown"
-        className={`inline-flex items-center gap-1 py-2 text-[15px] font-medium transition-colors hover:text-brand ${active ? 'text-brand' : 'text-navy'}`}
+        className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap py-2 text-[15px] font-medium transition-colors hover:text-brand ${active ? 'text-brand' : 'text-navy'}`}
       >
         Compliance <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
       </button>

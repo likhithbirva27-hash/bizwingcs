@@ -7,7 +7,7 @@ import { MegaMenu } from './MegaMenu.jsx';
 import { ServiceMenu } from './ServiceMenu.jsx';
 import { getService, subId } from '../data/services.js';
 
-const navLinkClass = ({ isActive }) => `py-2 text-[15px] font-medium transition-colors hover:text-brand ${isActive ? 'text-brand' : 'text-navy'}`;
+const navLinkClass = ({ isActive }) => `shrink-0 whitespace-nowrap py-2 text-[15px] font-medium transition-colors hover:text-brand ${isActive ? 'text-brand' : 'text-navy'}`;
 
 function MobileMenu({ onClose }) {
   const item = 'py-3 font-medium text-navy';
@@ -77,7 +77,7 @@ export default function SiteHeader() {
           <img src="/logo.svg" alt="BizWing Corporate Services" width="144" height="50" className="h-10 w-auto lg:h-[50px]" />
         </Link>
 
-        <nav className="hidden items-center gap-5 xl:flex 2xl:gap-7" aria-label="Main">
+        <nav className="hidden items-center gap-4 xl:flex 2xl:gap-6" aria-label="Main">
           <NavLink to="/" end className={navLinkClass} data-testid="nav-home">Home</NavLink>
           <MegaMenu active={pathname.startsWith('/compliance') || pathname === '/services/aml-compliance'} />
           <ServiceMenu slug="tax-advisory" label="Tax" />
@@ -89,7 +89,7 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link to="/contact?service=aml-compliance" className="btn-primary hidden px-6 py-3 sm:inline-flex" data-testid="header-book-consultation">Book a <span className="hidden 2xl:inline">compliance&nbsp;</span>consultation</Link>
+          <Link to="/contact?service=aml-compliance" className="btn-primary hidden whitespace-nowrap px-6 py-3 sm:inline-flex" data-testid="header-book-consultation">Book a consultation</Link>
           <button
             type="button"
             className="inline-flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-mist xl:hidden"
