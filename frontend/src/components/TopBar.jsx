@@ -1,4 +1,4 @@
-import { Phone, Mail, Linkedin } from 'lucide-react';
+import { Phone, Mail, Linkedin, Twitter } from 'lucide-react';
 import { site, telHref, mailHref } from '../config/site.js';
 
 export function TopBar() {
@@ -13,6 +13,11 @@ export function TopBar() {
           {site.social.linkedin && (
             <a href={site.social.linkedin} target="_blank" rel="noopener noreferrer" aria-label="BizWing on LinkedIn" className="hover:text-white" data-testid="topbar-linkedin">
               <Linkedin className="h-4 w-4" />
+            </a>
+          )}
+          {site.social.x && (
+            <a href={site.social.x} target="_blank" rel="noopener noreferrer" aria-label="BizWing on X" className="hover:text-white" data-testid="topbar-x">
+              <Twitter className="h-4 w-4" />
             </a>
           )}
         </div>

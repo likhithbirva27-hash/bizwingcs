@@ -28,10 +28,10 @@ export const site = {
 
   // Social profile URLs. Leave a value empty to hide that icon.
   social: {
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/company/bizwing-corporate-services-fzc-llc/',
     instagram: '',
     facebook: '',
-    x: '',
+    x: 'https://x.com/bizwingcs',
   },
 
   // Web3Forms access key (free at https://web3forms.com). Enquiries are emailed to the address you register there.
