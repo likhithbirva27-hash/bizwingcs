@@ -23,7 +23,6 @@ export const site = {
   // Emirate/city used in search-engine business data
   city: 'Ajman',
   workingHours: '[WORKING HOURS, e.g. Mon–Fri, 9:00 am – 6:00 pm]',
-  tradeLicence: '[TRADE LICENCE NO.]',
 
   // Google Maps > Share > Embed a map > copy only the src="..." URL. Leave empty to show a placeholder.
   mapEmbedUrl: '',

@@ -11,7 +11,6 @@ export function TopBar() {
           <span className="inline-flex items-center gap-2"><Clock className="h-3.5 w-3.5 text-brand" aria-hidden="true" /> {site.workingHours}</span>
         </div>
         <div className="flex items-center gap-5">
-          <span data-testid="topbar-licence">Trade Licence: {site.tradeLicence}</span>
           {site.social.linkedin && (
             <a href={site.social.linkedin} target="_blank" rel="noopener noreferrer" aria-label="BizWing on LinkedIn" className="hover:text-white" data-testid="topbar-linkedin">
               <Linkedin className="h-4 w-4" />

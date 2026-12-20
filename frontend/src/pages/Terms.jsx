@@ -4,7 +4,7 @@ import { pageMeta } from '../data/seo.js';
 import { site } from '../config/site.js';
 
 const sections = [
-  { h: '1. About these terms', p: [`These Terms of Use apply to your use of this website, operated by ${site.legalName} (Trade Licence No. ${site.tradeLicence}). By using the website you agree to these terms. If you do not agree, please do not use the website.`] },
+  { h: '1. About these terms', p: [`These Terms of Use apply to your use of this website, operated by ${site.legalName}. By using the website you agree to these terms. If you do not agree, please do not use the website.`] },
   { h: '2. Information only – not professional advice', p: ['Content on this website is provided for general information only. It is not legal, tax, compliance or other professional advice and should not be relied on as such. Regulations change and every situation is different, so please contact us for advice specific to your circumstances.'] },
   { h: '3. No client relationship', p: ['Using this website or sending us an enquiry does not create a client relationship. A client relationship begins only when we have agreed the scope of work and terms of engagement with you in writing.'] },
   { h: '4. Acceptable use', p: ['You agree not to:', ['Use the website for any unlawful purpose', 'Attempt to gain unauthorised access to the website or its systems', 'Submit false, misleading or malicious information through our forms', 'Copy or reproduce website content for commercial purposes without our permission']] },

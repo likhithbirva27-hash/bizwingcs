@@ -86,7 +86,7 @@ export default function Footer() {
       <div>
         <div className="container-x flex flex-col gap-4 pb-24 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
           <p data-testid="footer-copyright">
-            © {new Date().getFullYear()} {site.legalName.replace(/\.$/, '')}. All rights reserved. · Trade Licence No. {site.tradeLicence}
+            © {new Date().getFullYear()} {site.legalName.replace(/\.$/, '')}. All rights reserved.
           </p>
           <div className="flex items-center gap-5">
             <Link to="/privacy-policy" className="hover:text-white" data-testid="footer-privacy-link">Privacy Policy</Link>
