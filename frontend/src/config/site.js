@@ -24,7 +24,7 @@ export const site = {
   city: 'Ajman',
 
   // Google Maps > Share > Embed a map > copy only the src="..." URL. Leave empty to show a placeholder.
-  mapEmbedUrl: '',
+  mapEmbedUrl: 'https://maps.google.com/maps?q=Amber%20Gem%20Tower%2C%20Ajman%2C%20UAE&z=16&output=embed',
 
   // Social profile URLs. Leave a value empty to hide that icon.
   social: {

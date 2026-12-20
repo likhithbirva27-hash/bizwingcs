@@ -64,7 +64,7 @@ export default function Contact() {
             <div className="relative flex h-[340px] flex-col items-center justify-center gap-3 overflow-hidden rounded-2xl border border-navy/10 bg-mist p-6 text-center" data-testid="contact-map-placeholder">
               <span className="flex h-14 w-14 items-center justify-center rounded-full bg-navy text-white shadow-lift"><MapPinned className="h-6 w-6" aria-hidden="true" /></span>
               <p className="font-semibold text-navy">{site.address}</p>
-              <p className="max-w-md text-sm text-body">[MAP PLACEHOLDER] Add your Google Maps embed URL to <code>mapEmbedUrl</code> in src/config/site.js to show the map here.</p>
+              <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address)}`} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-brand hover:underline">Open in Google Maps</a>
             </div>
           )}
         </div>
