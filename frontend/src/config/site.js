@@ -19,7 +19,7 @@ export const site = {
   whatsapp: '[WHATSAPP NUMBER]',
   whatsappMessage: 'Hello BizWing, I would like to book a consultation.',
   email: 'info@bizwingcs.com',
-  address: 'BC-893961, 26th Floor, Amber Gem Tower, Ajman, UAE',
+  address: '26th Floor, Amber Gem Tower, Ajman, UAE',
   // Emirate/city used in search-engine business data
   city: 'Ajman',
 
