@@ -4,6 +4,8 @@ import { Menu, X, Phone } from 'lucide-react';
 import { compliancePages, compliancePath } from '../data/compliance.js';
 import { site, telHref } from '../config/site.js';
 import { MegaMenu } from './MegaMenu.jsx';
+import { ServiceMenu } from './ServiceMenu.jsx';
+import { getService, subId } from '../data/services.js';
 
 const navLinkClass = ({ isActive }) => `py-2 text-[15px] font-medium transition-colors hover:text-brand ${isActive ? 'text-brand' : 'text-navy'}`;
 
@@ -19,9 +21,24 @@ function MobileMenu({ onClose }) {
             <NavLink key={c.slug} to={compliancePath(c.slug)} onClick={onClose} className="py-2 text-sm text-body" data-testid={`mobile-nav-${c.slug}`}>{c.short}</NavLink>
           ))}
         </div>
-        <NavLink to="/services/tax-advisory" onClick={onClose} className={item} data-testid="mobile-nav-tax">Tax</NavLink>
-        <NavLink to="/services/accounting-bookkeeping" onClick={onClose} className={item} data-testid="mobile-nav-accounting">Accounting</NavLink>
-        <NavLink to="/services/it-services" onClick={onClose} className={item} data-testid="mobile-nav-it">IT & Cybersecurity</NavLink>
+        <NavLink to="/services/tax-advisory" end onClick={onClose} className={item} data-testid="mobile-nav-tax">Tax</NavLink>
+        <div className="mb-2 ml-3 flex flex-col border-l-2 border-brand/30 pl-4">
+          {getService('tax-advisory').subs.map((x) => (
+            <NavLink key={x.title} to={`/services/tax-advisory#${subId(x.title)}`} onClick={onClose} className="py-2 text-sm text-body">{x.title}</NavLink>
+          ))}
+        </div>
+        <NavLink to="/services/accounting-bookkeeping" end onClick={onClose} className={item} data-testid="mobile-nav-accounting">Accounting</NavLink>
+        <div className="mb-2 ml-3 flex flex-col border-l-2 border-brand/30 pl-4">
+          {getService('accounting-bookkeeping').subs.map((x) => (
+            <NavLink key={x.title} to={`/services/accounting-bookkeeping#${subId(x.title)}`} onClick={onClose} className="py-2 text-sm text-body">{x.title}</NavLink>
+          ))}
+        </div>
+        <NavLink to="/services/it-services" end onClick={onClose} className={item} data-testid="mobile-nav-it">IT & Cybersecurity</NavLink>
+        <div className="mb-2 ml-3 flex flex-col border-l-2 border-brand/30 pl-4">
+          {getService('it-services').subs.map((x) => (
+            <NavLink key={x.title} to={`/services/it-services#${subId(x.title)}`} onClick={onClose} className="py-2 text-sm text-body">{x.title}</NavLink>
+          ))}
+        </div>
         <NavLink to="/industries" onClick={onClose} className={item} data-testid="mobile-nav-industries">Industries</NavLink>
         <NavLink to="/about" onClick={onClose} className={item} data-testid="mobile-nav-about">About</NavLink>
         <NavLink to="/contact" onClick={onClose} className={item} data-testid="mobile-nav-contact">Contact</NavLink>
@@ -60,19 +77,19 @@ export default function SiteHeader() {
           <img src="/logo.svg" alt="BizWing Corporate Services" width="144" height="50" className="h-10 w-auto lg:h-[50px]" />
         </Link>
 
-        <nav className="hidden items-center gap-7 xl:flex" aria-label="Main">
+        <nav className="hidden items-center gap-5 xl:flex 2xl:gap-7" aria-label="Main">
           <NavLink to="/" end className={navLinkClass} data-testid="nav-home">Home</NavLink>
           <MegaMenu active={pathname.startsWith('/compliance') || pathname === '/services/aml-compliance'} />
-          <NavLink to="/services/tax-advisory" className={navLinkClass} data-testid="nav-tax">Tax</NavLink>
-          <NavLink to="/services/accounting-bookkeeping" className={navLinkClass} data-testid="nav-accounting">Accounting</NavLink>
-          <NavLink to="/services/it-services" className={navLinkClass} data-testid="nav-it">IT & Cybersecurity</NavLink>
+          <ServiceMenu slug="tax-advisory" label="Tax" />
+          <ServiceMenu slug="accounting-bookkeeping" label="Accounting" />
+          <ServiceMenu slug="it-services" label="IT & Cybersecurity" />
           <NavLink to="/industries" className={navLinkClass} data-testid="nav-industries">Industries</NavLink>
           <NavLink to="/about" className={navLinkClass} data-testid="nav-about">About</NavLink>
           <NavLink to="/contact" className={navLinkClass} data-testid="nav-contact">Contact</NavLink>
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link to="/contact?service=aml-compliance" className="btn-primary hidden px-6 py-3 sm:inline-flex" data-testid="header-book-consultation">Book a compliance consultation</Link>
+          <Link to="/contact?service=aml-compliance" className="btn-primary hidden px-6 py-3 sm:inline-flex" data-testid="header-book-consultation">Book a <span className="hidden 2xl:inline">compliance&nbsp;</span>consultation</Link>
           <button
             type="button"
             className="inline-flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-mist xl:hidden"
