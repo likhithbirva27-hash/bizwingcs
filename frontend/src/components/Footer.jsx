@@ -1,8 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Clock, Linkedin, Instagram, Facebook, Twitter, ArrowUp } from 'lucide-react';
-import { site, telHref, mailHref, waHref } from '../config/site.js';
+import { site, telHref, mailHref } from '../config/site.js';
 import { compliancePages, compliancePath } from '../data/compliance.js';
-import { WhatsAppIcon } from './WhatsApp.jsx';
 
 const socialIcons = { linkedin: Linkedin, instagram: Instagram, facebook: Facebook, x: Twitter };
 
@@ -74,7 +73,6 @@ export default function Footer() {
           <FooterHeading>Contact</FooterHeading>
           <ul className="space-y-4 text-sm">
             <li className="flex gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={telHref} className={linkCls} data-testid="footer-phone">{site.phone}</a></li>
-            <li className="flex gap-3"><WhatsAppIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={waHref} target="_blank" rel="noopener noreferrer" className={linkCls} data-testid="footer-whatsapp">WhatsApp: {site.whatsapp}</a></li>
             <li className="flex gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={mailHref} className={`${linkCls} break-all`} data-testid="footer-email">{site.email}</a></li>
             <li className="flex gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><span>{site.address}</span></li>
             <li className="flex gap-3"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><span>{site.workingHours}</span></li>

@@ -2,13 +2,11 @@ import { Phone, Mail, MapPin, Clock, MapPinned } from 'lucide-react';
 import { Seo } from '../components/Seo.jsx';
 import { PageHero } from '../components/Sections.jsx';
 import { ContactForm } from '../components/ContactForm.jsx';
-import { WhatsAppIcon } from '../components/WhatsApp.jsx';
 import { pageMeta } from '../data/seo.js';
-import { site, telHref, mailHref, waHref } from '../config/site.js';
+import { site, telHref, mailHref } from '../config/site.js';
 
 const cards = [
   { icon: Phone, label: 'Phone', value: site.phone, href: telHref, id: 'phone' },
-  { icon: WhatsAppIcon, label: 'WhatsApp', value: site.whatsapp, href: waHref, external: true, id: 'whatsapp' },
   { icon: Mail, label: 'Email', value: site.email, href: mailHref, id: 'email' },
   { icon: MapPin, label: 'Office', value: site.address, id: 'address' },
   { icon: Clock, label: 'Working hours', value: site.workingHours, id: 'hours' },
