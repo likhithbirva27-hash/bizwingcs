@@ -41,7 +41,7 @@ export const site = {
   twitterHandle: '@bizwingcs',
 
   // Web3Forms access key (free at https://web3forms.com). Enquiries are emailed to the address you register there.
-  web3formsAccessKey: 'YOUR_WEB3FORMS_ACCESS_KEY',
+  web3formsAccessKey: '6f2e4b50-45c1-4164-ac8c-285abb39cdd7',
 
   // Client testimonials (only real ones, with permission). The section stays hidden while this list is empty.
   // Format of each item: { quote: '', name: '', role: '', company: '' }
