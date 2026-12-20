@@ -37,7 +37,7 @@ export default function Contact() {
         title="Book a consultation"
         intro="Tell us a little about your business and what you need. We’ll get back to you with clear next steps – or reach us directly by phone, WhatsApp or email."
         crumbs={[{ label: 'Contact' }]}
-        image="/images/dubai-towers.jpg"
+        image="/images/dubai-towers.webp"
       />
       <section className="section bg-mist">
         <div className="container-x grid gap-10 lg:grid-cols-[1.55fr_1fr] lg:gap-12">

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { CheckCircle2, AlertCircle, Loader2, Send } from 'lucide-react';
 import { site } from '../config/site.js';
@@ -33,7 +33,11 @@ function Field({ id, label, error, required, children }) {
 export function ContactForm() {
   const [params] = useSearchParams();
   const preset = serviceOptions.some((o) => o.value === params.get('service')) ? params.get('service') : '';
-  const [values, setValues] = useState({ name: '', company: '', email: '', phone: '+971 ', service: preset, message: '', consent: false, botcheck: false });
+  const [values, setValues] = useState({ name: '', company: '', email: '', phone: '+971 ', service: '', message: '', consent: false, botcheck: false });
+  // Applied after load so the pre-rendered HTML and the first client render match.
+  useEffect(() => {
+    if (preset) setValues((v) => (v.service ? v : { ...v, service: preset }));
+  }, [preset]);
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle');
   const [errorMsg, setErrorMsg] = useState('');

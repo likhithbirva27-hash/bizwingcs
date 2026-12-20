@@ -40,7 +40,7 @@ const supporting = [
   { icon: Laptop, title: 'IT & Cybersecurity', text: 'Protect customer data and keep secure, retrievable compliance records.', to: '/services/it-services' },
 ];
 
-const faqs = [
+export const homeFaqs = [
   { q: 'How do I know if my business has AML/CFT obligations?', a: 'It depends on your activities. Real estate brokers, dealers in precious metals and stones, accountants, auditors, lawyers, corporate service providers, virtual asset providers and others are commonly in scope. We confirm your position and which supervisor applies.' },
   { q: 'What does a supervisor usually look for during an inspection?', a: 'Typically a documented risk assessment, approved policies and procedures, evidence of due diligence and screening, goAML registration and reporting, training records and signs that the programme is overseen and reviewed.' },
   { q: 'We are a small business. Do we really need all of this?', a: 'Requirements apply regardless of size, but the approach should be proportionate. We design programmes that match your scale so compliance is manageable rather than burdensome.' },
@@ -53,7 +53,7 @@ function HeroVisual() {
   return (
     <div className="fade-in-3 relative mx-auto w-full max-w-[560px] lg:mr-0">
       <div aria-hidden="true" className="absolute -right-3 -top-3 hidden h-32 w-32 rounded-2xl border-2 border-brand/80 sm:block lg:-right-5 lg:-top-5" />
-      <Photo src="/images/hero-dubai-skyline.jpg" alt="Dubai business district skyline" eager className="aspect-[4/3] shadow-2xl ring-1 ring-white/10 lg:aspect-[4/5]" />
+      <Photo src="/images/hero-dubai-skyline.webp" alt="Dubai business district skyline" eager className="aspect-[4/3] shadow-2xl ring-1 ring-white/10 lg:aspect-[4/5]" />
       <div className="absolute -bottom-10 left-4 right-4 rounded-2xl bg-white p-5 shadow-lift sm:-left-8 sm:right-auto sm:p-6" data-testid="hero-floating-card">
         <p className="font-heading text-sm font-bold text-navy">Your compliance, covered</p>
         <ul className="mt-4 grid grid-cols-4 gap-3 sm:gap-4">
@@ -76,7 +76,7 @@ function Hero() {
       <LinePattern className="-z-10 text-white/[0.045]" />
       <div className="container-x grid items-center gap-16 pb-32 pt-14 lg:min-h-[calc(100svh-126px)] lg:grid-cols-[1.2fr_1fr] lg:pb-32 lg:pt-16">
         <div>
-          <p className="fade-in eyebrow eyebrow-light" data-testid="hero-eyebrow">AML/CFT compliance specialists · UAE</p>
+          <p className="fade-in eyebrow eyebrow-light" data-testid="hero-eyebrow">AML/CFT compliance consultants · Dubai &amp; UAE</p>
           <h1 className="fade-in-2 mt-6 text-[clamp(2.4rem,1.4rem+3.3vw,4.2rem)] font-extrabold leading-[1.04] tracking-[-0.03em] text-white" data-testid="hero-heading">
             Close your AML gaps{' '}
             <span className="relative inline-block">before<span aria-hidden="true" className="absolute -bottom-1 left-0 h-1.5 w-full rounded-full bg-brand" /></span>{' '}
@@ -127,7 +127,7 @@ function WhyUs() {
   return (
     <section className="section">
       <div className="container-x grid gap-14 lg:grid-cols-2 lg:items-center lg:gap-20">
-        <Photo src="/images/team-meeting.jpg" alt="Compliance advisers meeting with a client" className="aspect-[4/3] shadow-card lg:aspect-[4/5]" />
+        <Photo src="/images/team-meeting.webp" alt="Compliance advisers meeting with a client" className="aspect-[4/3] shadow-card lg:aspect-[4/5]" />
         <div>
           <SectionHeading eyebrow="Why BizWing" title="Compliance support that holds up under scrutiny" text="We focus on what supervisors expect to see – and on making it workable for your team." />
           <ul className="mt-10 divide-y divide-navy/10">
@@ -209,7 +209,7 @@ export default function HomeCompliance() {
       <SupportingServices />
       <Testimonials />
 
-      <FaqSection title="Compliance questions, answered" text="Straight answers about AML/CFT obligations for UAE businesses." items={faqs} idPrefix="home-faq" />
+      <FaqSection title="Compliance questions, answered" text="Straight answers about AML/CFT obligations for UAE businesses." items={homeFaqs} idPrefix="home-faq" />
 
       <CtaBand title="Not sure where your AML gaps are?" text="Start with a health check or a free consultation and get a clear, prioritised view of what to fix." to={healthCheckCta.to} label={healthCheckCta.label} secondary={consultCta} />
     </>

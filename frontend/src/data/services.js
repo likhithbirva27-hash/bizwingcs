@@ -9,11 +9,12 @@ import {
 export const services = [
   {
     slug: 'business-setup',
+    heading: 'Business Setup & Corporate Support Services in the UAE',
     title: 'Corporate Support Services',
     menuLine: 'Business setup, licensing and PRO services',
     subsHeading: 'What our corporate support covers',
     icon: Building2,
-    image: '/images/dubai-business-district.jpg',
+    image: '/images/dubai-business-district.webp',
     summary:
       'Business setup, licensing, PRO, visa and governance support – structured so your company starts compliant from day one and stays in good standing.',
     intro:
@@ -49,11 +50,12 @@ export const services = [
   },
   {
     slug: 'aml-compliance',
+    heading: 'AML & Compliance Services in the UAE',
     title: 'AML & Compliance',
     menuLine: 'AML/CFT programmes, MLRO support and audits',
     subsHeading: 'Our AML & compliance services',
     icon: ShieldCheck,
-    image: '/images/compliance-review.jpg',
+    image: '/images/compliance-review.webp',
     summary:
       'Practical AML/CFT compliance for regulated businesses – from risk assessments and policies to outsourced MLRO support, screening, goAML reporting, training and audits.',
     intro:
@@ -90,11 +92,12 @@ export const services = [
   },
   {
     slug: 'tax-advisory',
+    heading: 'Corporate Tax & VAT Advisory in the UAE',
     title: 'Tax Advisory',
     menuLine: 'Corporate tax, VAT, transfer pricing and ESR',
     subsHeading: 'Tax advisory services',
     icon: Receipt,
-    image: '/images/tax-documents.jpg',
+    image: '/images/tax-documents.webp',
     summary:
       'Corporate tax and VAT registration, returns and planning, transfer pricing documentation, economic substance support and assistance with FTA audits and queries.',
     intro:
@@ -128,11 +131,12 @@ export const services = [
   },
   {
     slug: 'accounting-bookkeeping',
+    heading: 'Accounting & Bookkeeping Services in the UAE',
     title: 'Accounting & Bookkeeping',
     menuLine: 'Bookkeeping, management accounts and payroll',
     subsHeading: 'Accounting and bookkeeping services',
     icon: BookOpen,
-    image: '/images/accounting-bookkeeping.jpg',
+    image: '/images/accounting-bookkeeping.webp',
     summary:
       'Accurate monthly bookkeeping, reconciliations, management accounts, year-end support and payroll – books that stand up to VAT, corporate tax and AML review.',
     intro:
@@ -168,6 +172,7 @@ export const services = [
   },
   {
     slug: 'it-services',
+    heading: 'IT Support & Cybersecurity for UAE Businesses',
     title: 'IT & Cybersecurity',
     menuLine: 'Secure systems, data protection and managed support',
     subsHeading: 'What our IT team delivers',
@@ -183,7 +188,7 @@ export const services = [
       ],
     },
     icon: Laptop,
-    image: '/images/it-infrastructure.jpg',
+    image: '/images/it-infrastructure.webp',
     summary:
       'Secure IT that protects customer data and supports your compliance – secure record keeping, business email, devices, networks, backups, cloud and managed support.',
     intro:

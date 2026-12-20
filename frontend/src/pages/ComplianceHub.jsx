@@ -6,7 +6,7 @@ import { approachSteps } from '../data/compliance.js';
 import { pageMeta } from '../data/seo.js';
 import { consultCta, healthCheckCta } from './HomeCompliance.jsx';
 
-const faqs = [
+export const hubFaqs = [
   { q: 'Which UAE businesses must comply with AML/CFT requirements?', a: 'Financial institutions and designated non-financial businesses and professions (DNFBPs), including real estate brokers, dealers in precious metals and stones, accountants, auditors, lawyers, corporate service providers, and virtual asset service providers, among others. Coverage depends on your activities.' },
   { q: 'Who supervises my business for AML purposes?', a: 'That depends on your licence and activity. Supervisors can include federal authorities, free zone authorities and financial regulators. We help you identify yours and understand its expectations.' },
   { q: 'What is the first step if we have nothing in place?', a: 'Usually a documented risk assessment, followed by policies and procedures, goAML registration and the appointment of a compliance officer. We help you prioritise based on your situation.' },
@@ -20,10 +20,10 @@ export default function ComplianceHub() {
     <>
       <Seo page={pageMeta['aml-compliance']} />
       <PageHero
-        title="AML & Compliance"
+        title="AML & Compliance Services in the UAE"
         intro="Practical AML/CFT compliance for regulated UAE businesses – from risk assessment and policies to outsourced MLRO support, screening, goAML reporting, training and independent review."
         crumbs={[{ label: 'Services', to: '/services' }, { label: 'AML & Compliance' }]}
-        image="/images/compliance-review.jpg"
+        image="/images/compliance-review.webp"
         actions={<HeroActions to={consultCta.to} label={consultCta.label} secondary={healthCheckCta} />}
       />
 
@@ -36,7 +36,7 @@ export default function ComplianceHub() {
               <p>Supervisors increasingly look for evidence, not just documents. We help you build a programme that is proportionate to your business, run it consistently and keep the records that demonstrate it.</p>
             </div>
           </div>
-          <Photo src="/images/screening-review.jpg" alt="Compliance analyst reviewing customer files" className="aspect-[4/3] shadow-card" />
+          <Photo src="/images/screening-review.webp" alt="Compliance analyst reviewing customer files" className="aspect-[4/3] shadow-card" />
         </div>
         <div className="container-x mt-16"><ObligationsPanel /></div>
       </section>
@@ -57,7 +57,7 @@ export default function ComplianceHub() {
         </div>
       </section>
 
-      <FaqSection title="AML compliance FAQs" text="What regulated businesses most often ask us." items={faqs} idPrefix="hub-faq" />
+      <FaqSection title="AML compliance FAQs" text="What regulated businesses most often ask us." items={hubFaqs} idPrefix="hub-faq" />
 
       <CtaBand title="Not sure where your AML gaps are?" text="Start with a health check or a free consultation and get a clear, prioritised view of what to fix." to={healthCheckCta.to} label={healthCheckCta.label} secondary={consultCta} />
     </>

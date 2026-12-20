@@ -1,1 +1,2 @@
-/*    /index.html   200
+/_pages/*  /:splat  301
+/*  /_pages/:splat.html  200

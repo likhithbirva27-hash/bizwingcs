@@ -11,7 +11,7 @@ export const site = {
     'A UAE compliance-led advisory practice helping regulated businesses build, run and evidence AML/CFT programmes – with supporting tax, IT and corporate services.',
 
   // Live website address, no trailing slash. Used for sitemap.xml, robots.txt, canonical and Open Graph tags.
-  domain: 'https://www.yourdomain.com',
+  domain: 'https://bizwingcs.com',
 
   // Contact details (shown exactly as typed)
   phone: '+971 50 781 3620',
@@ -33,6 +33,12 @@ export const site = {
     facebook: '',
     x: 'https://x.com/bizwingcs',
   },
+
+  // Search engine ownership checks (optional). Easiest is the DNS TXT record method in Google Search Console,
+  // which needs nothing here. If you choose the "HTML tag" method instead, paste only the content="..." value.
+  googleSiteVerification: '',
+  bingSiteVerification: '',
+  twitterHandle: '@bizwingcs',
 
   // Web3Forms access key (free at https://web3forms.com). Enquiries are emailed to the address you register there.
   web3formsAccessKey: 'YOUR_WEB3FORMS_ACCESS_KEY',

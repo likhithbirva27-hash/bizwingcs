@@ -14,7 +14,7 @@ export const compliancePages = [
     short: 'Outsourced MLRO',
     menuLine: 'An experienced compliance officer without a full-time hire',
     icon: UserCheck,
-    image: '/images/team-meeting.jpg',
+    image: '/images/team-meeting.webp',
     summary: 'Experienced compliance officer and MLRO support on an ongoing or interim basis, so your AML/CFT programme is owned, run and evidenced properly.',
     intro: 'Regulated businesses are expected to have a compliance officer who understands the business, oversees the AML/CFT programme and handles suspicious activity decisions. For many firms a full-time hire is not proportionate. We provide that role as a service – working closely with your management, keeping your programme current and making sure decisions are documented.',
     includes: [
@@ -46,7 +46,7 @@ export const compliancePages = [
     short: 'Risk assessment & policies',
     menuLine: 'Enterprise-wide risk assessment and practical AML policies',
     icon: Target,
-    image: '/images/compliance-review.jpg',
+    image: '/images/compliance-review.webp',
     summary: 'An enterprise-wide risk assessment and AML/CFT policies and procedures written for your business – the foundation every supervisor looks at first.',
     intro: 'A risk-based approach starts with understanding where your business is exposed to money laundering, terrorist financing and sanctions risk. We document that assessment and translate it into policies, procedures and controls that are proportionate, practical and easy for your team to follow.',
     includes: [
@@ -78,7 +78,7 @@ export const compliancePages = [
     short: 'KYC, CDD & screening',
     menuLine: 'Due diligence, UBO checks, sanctions, PEP and media screening',
     icon: ScanSearch,
-    image: '/images/screening-review.jpg',
+    image: '/images/screening-review.webp',
     summary: 'Customer due diligence, KYC and UBO verification, sanctions, PEP and adverse media screening, and ongoing monitoring that stands up to review.',
     intro: 'Knowing who you are dealing with is at the heart of AML/CFT compliance. We help you design and run due diligence that is proportionate to risk – from standard onboarding checks to enhanced due diligence on higher-risk relationships – with screening and ongoing monitoring that is consistently documented.',
     includes: [
@@ -110,7 +110,7 @@ export const compliancePages = [
     short: 'goAML & reporting',
     menuLine: 'Registration, STR/SAR and other required report support',
     icon: Send,
-    image: '/images/goaml-reporting.jpg',
+    image: '/images/goaml-reporting.webp',
     summary: 'goAML registration, plus support preparing and filing suspicious transaction and activity reports and the other reports your sector requires.',
     intro: 'goAML is the platform the UAE Financial Intelligence Unit uses for registration and reporting. Getting registered correctly, knowing which reports apply to your sector and submitting complete, well-reasoned reports on time are all part of meeting your obligations. We guide you through each step.',
     includes: [
@@ -142,7 +142,7 @@ export const compliancePages = [
     short: 'AML/CFT training',
     menuLine: 'Role-based training for staff, management and the board',
     icon: GraduationCap,
-    image: '/images/aml-training.jpg',
+    image: '/images/aml-training.webp',
     summary: 'Role-based AML/CFT training for staff, management and board members – practical, sector-specific and documented for your records.',
     intro: 'Your controls are only as strong as the people applying them. We deliver training that explains obligations in plain English, uses examples relevant to your sector and gives each audience what they need – from front-line red flags to board-level oversight.',
     includes: [
@@ -174,7 +174,7 @@ export const compliancePages = [
     short: 'AML audit & health check',
     menuLine: 'Independent review, inspection readiness and remediation',
     icon: ClipboardCheck,
-    image: '/images/compliance-review.jpg',
+    image: '/images/compliance-review.webp',
     summary: 'An independent AML audit or health check that shows where you stand, prepares you for inspection and helps remediate findings.',
     intro: 'An independent review tests whether your AML/CFT programme works in practice, not just on paper. Whether you need a periodic independent audit, a quick health check before an inspection or help closing findings already raised, we give you a clear, prioritised picture and practical next steps.',
     includes: [

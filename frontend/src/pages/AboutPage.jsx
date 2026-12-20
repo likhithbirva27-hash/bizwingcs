@@ -22,7 +22,7 @@ export default function AboutPage() {
   return (
     <>
       <Seo page={pageMeta.about} />
-      <PageHero title="About BizWing" intro="A compliance-led advisory practice helping regulated UAE businesses meet their AML/CFT obligations – with supporting tax and IT services." crumbs={[{ label: 'About' }]} image="/images/team-meeting.jpg" />
+      <PageHero title="About BizWing" intro="A compliance-led advisory practice helping regulated UAE businesses meet their AML/CFT obligations – with supporting tax and IT services." crumbs={[{ label: 'About' }]} image="/images/team-meeting.webp" />
 
       <section className="section">
         <div className="container-x grid gap-14 lg:grid-cols-2 lg:items-center lg:gap-20">
@@ -33,7 +33,7 @@ export default function AboutPage() {
               <p>Because compliance touches everything from data security to tax filings, we also support clients with tax advisory, IT and cybersecurity, and corporate support – so a regulated business can rely on one partner for the essentials.</p>
             </div>
           </div>
-          <Photo src="/images/screening-review.jpg" alt="Compliance adviser reviewing reports" className="aspect-[4/3] shadow-card" />
+          <Photo src="/images/screening-review.webp" alt="Compliance adviser reviewing reports" className="aspect-[4/3] shadow-card" />
         </div>
       </section>
 

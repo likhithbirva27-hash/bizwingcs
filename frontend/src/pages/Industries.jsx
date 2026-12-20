@@ -11,7 +11,7 @@ export default function Industries() {
         title="Who must comply"
         intro="AML/CFT obligations in the UAE reach many sectors beyond banking. We help regulated businesses in each of these sectors understand what applies to them and put the right controls in place."
         crumbs={[{ label: 'Industries' }]}
-        image="/images/dubai-business-district.jpg"
+        image="/images/dubai-business-district.webp"
       />
       <section className="section bg-mist">
         <div className="container-x grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">

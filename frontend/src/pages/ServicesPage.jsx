@@ -30,7 +30,7 @@ export default function ServicesPage() {
         title="Our services"
         intro="A compliance-led practice: AML/CFT programmes and support for regulated UAE businesses, with tax and IT services that complement them."
         crumbs={[{ label: 'Services' }]}
-        image="/images/dubai-towers.jpg"
+        image="/images/dubai-towers.webp"
       />
 
       <section className="section">

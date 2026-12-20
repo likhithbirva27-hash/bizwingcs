@@ -11,7 +11,7 @@ Open **`src/config/site.js`** and replace every placeholder:
 | Setting | What to enter |
 |---|---|
 | `legalName` | Company legal name shown in the footer |
-| `domain` | Your live website address, e.g. `https://www.bizwing.ae` (no trailing slash). Used for sitemap, robots.txt, canonical and social-share tags |
+| `domain` | Your live website address, e.g. `https://bizwingcs.com` (no trailing slash). Used for sitemap, robots.txt, canonical, social-share tags and structured data |
 | `phone` | `[PHONE]` → e.g. `+971 4 123 4567` |
 | `whatsapp` | `[WHATSAPP NUMBER]` → **digits only** with country code, e.g. `971501234567` |
 | `email` | `[EMAIL]` |
@@ -42,19 +42,21 @@ npm run dev      # local preview at http://localhost:3000
 npm run build    # creates the dist/ folder
 ```
 
-The build also generates, from your config:
+The build pre-renders every page to real HTML (React then takes over in the browser), so Google sees the full text of each page without running JavaScript. It also generates, from your config:
+- the home page as `dist/index.html` and every other page as `dist/_pages/<path>.html` (for example `dist/_pages/services/tax-advisory.html`), each with its own title, meta description, canonical URL, Open Graph tags and JSON-LD structured data (organisation, breadcrumbs, service and FAQ)
 - `dist/sitemap.xml` and `dist/robots.txt` (using `domain`)
-- a pre-filled HTML file per page (e.g. `dist/about/index.html`) with its own title, meta description and Open Graph tags, so search engines and link previews see the right information
-- `dist/404.html`
+- `dist/404.html`, served with a real 404 status
+
+The build stops with an error if `domain` is still the placeholder. Page titles and descriptions live in `src/data/seo.js`; structured data in `src/seo/schema.js`.
 
 ## 4. Upload to hosting
 
 Upload **the contents of `dist/`** (not the folder itself) to your web root:
 
-- **cPanel / Apache shared hosting:** upload into `public_html/`. The included `.htaccess` handles clean URLs. Make sure hidden files are shown so `.htaccess` is uploaded.
+- **Hostinger / cPanel / Apache / LiteSpeed:** upload into `public_html/`, replacing the old files (delete the old per-page folders such as `about/`, `services/`, `compliance/` first). The included `.htaccess` maps clean URLs to the pre-rendered pages, redirects `www` and `http` to `https://bizwingcs.com` and returns real 404s. Make sure hidden files are shown so `.htaccess` is uploaded. If you change domain, update the redirect line in `public/.htaccess` too.
 - **Netlify:** drag-and-drop `dist/` or connect the repo (build command `npm run build`, publish directory `dist`). `_redirects` is included.
 - **Vercel:** import the project; `vercel.json` is included.
-- **Other static hosts:** configure all unknown routes to serve `/index.html`.
+- **Other static hosts:** map each clean URL `/x/y` to `/_pages/x/y.html` and serve `404.html` for anything else. (Only the Hostinger `.htaccess` setup has been tested.)
 
 ## 5. Replacing images and logo
 

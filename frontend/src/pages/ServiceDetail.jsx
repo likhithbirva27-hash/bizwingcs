@@ -55,7 +55,7 @@ export default function ServiceDetail() {
     <>
       <Seo page={pageMeta[s.slug]} />
       <PageHero
-        title={s.title}
+        title={s.heading || s.title}
         intro={s.summary}
         crumbs={[{ label: 'Services', to: '/services' }, { label: s.title }]}
         image={s.image}
