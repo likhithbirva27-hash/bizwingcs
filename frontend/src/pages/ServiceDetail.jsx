@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
-import { BadgeCheck, Phone, Send, ArrowRight, Clock } from 'lucide-react';
+import { BadgeCheck, Phone, Send, ArrowRight } from 'lucide-react';
 import { Seo } from '../components/Seo.jsx';
 import { SectionHeading, Photo } from '../components/Primitives.jsx';
 import { PageHero, HeroActions, CtaBand, FaqSection, Timeline } from '../components/Sections.jsx';
@@ -20,7 +20,6 @@ export function HelpBox({ s }) {
         <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-ghost-light" data-testid="help-box-whatsapp"><WhatsAppIcon className="h-4 w-4" /> WhatsApp us</a>
         <Link to={`/contact?service=${s.slug}`} className="btn-primary" data-testid="help-box-enquiry"><Send className="h-4 w-4" /> Send an enquiry</Link>
       </div>
-      <p className="mt-6 flex items-start gap-2 border-t border-white/10 pt-5 text-sm text-slate-300"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" /> {site.workingHours}</p>
     </div>
   );
 }

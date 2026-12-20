@@ -1,4 +1,4 @@
-import { Phone, Mail, Clock, Linkedin } from 'lucide-react';
+import { Phone, Mail, Linkedin } from 'lucide-react';
 import { site, telHref, mailHref } from '../config/site.js';
 
 export function TopBar() {
@@ -8,7 +8,6 @@ export function TopBar() {
         <div className="flex items-center gap-7">
           <a href={telHref} className="inline-flex items-center gap-2 hover:text-white" data-testid="topbar-phone"><Phone className="h-3.5 w-3.5 text-brand" aria-hidden="true" /> {site.phone}</a>
           <a href={mailHref} className="inline-flex items-center gap-2 hover:text-white" data-testid="topbar-email"><Mail className="h-3.5 w-3.5 text-brand" aria-hidden="true" /> {site.email}</a>
-          <span className="inline-flex items-center gap-2"><Clock className="h-3.5 w-3.5 text-brand" aria-hidden="true" /> {site.workingHours}</span>
         </div>
         <div className="flex items-center gap-5">
           {site.social.linkedin && (

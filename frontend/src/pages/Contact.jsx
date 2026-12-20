@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Clock, MapPinned } from 'lucide-react';
+import { Phone, Mail, MapPin, MapPinned } from 'lucide-react';
 import { Seo } from '../components/Seo.jsx';
 import { PageHero } from '../components/Sections.jsx';
 import { ContactForm } from '../components/ContactForm.jsx';
@@ -9,7 +9,6 @@ const cards = [
   { icon: Phone, label: 'Phone', value: site.phone, href: telHref, id: 'phone' },
   { icon: Mail, label: 'Email', value: site.email, href: mailHref, id: 'email' },
   { icon: MapPin, label: 'Office', value: site.address, id: 'address' },
-  { icon: Clock, label: 'Working hours', value: site.workingHours, id: 'hours' },
 ];
 
 function ContactCard({ c }) {

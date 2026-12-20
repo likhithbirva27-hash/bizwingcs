@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Clock, Linkedin, Instagram, Facebook, Twitter, ArrowUp } from 'lucide-react';
+import { Phone, Mail, MapPin, Linkedin, Instagram, Facebook, Twitter, ArrowUp } from 'lucide-react';
 import { site, telHref, mailHref } from '../config/site.js';
 import { compliancePages, compliancePath } from '../data/compliance.js';
 
@@ -75,7 +75,6 @@ export default function Footer() {
             <li className="flex gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={telHref} className={linkCls} data-testid="footer-phone">{site.phone}</a></li>
             <li className="flex gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><a href={mailHref} className={`${linkCls} break-all`} data-testid="footer-email">{site.email}</a></li>
             <li className="flex gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><span>{site.address}</span></li>
-            <li className="flex gap-3"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand" /><span>{site.workingHours}</span></li>
           </ul>
         </div>
       </div>
