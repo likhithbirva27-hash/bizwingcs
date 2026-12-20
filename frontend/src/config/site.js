@@ -16,7 +16,7 @@ export const site = {
   // Contact details (shown exactly as typed)
   phone: '+971 50 781 3620',
   // WhatsApp: digits only incl. country code, e.g. 971501234567
-  whatsapp: '[WHATSAPP NUMBER]',
+  whatsapp: '971507813620',
   whatsappMessage: 'Hello BizWing, I would like to book a consultation.',
   email: 'info@bizwingcs.com',
   address: '26th Floor, Amber Gem Tower, Ajman, UAE',
