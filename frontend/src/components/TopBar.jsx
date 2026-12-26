@@ -1,5 +1,12 @@
-import { Phone, Mail, Linkedin, Twitter } from 'lucide-react';
+import { Phone, Mail, Linkedin, Twitter, Facebook, Instagram } from 'lucide-react';
 import { site, telHref, mailHref } from '../config/site.js';
+
+const socialLinks = [
+  { key: 'linkedin', label: 'LinkedIn', Icon: Linkedin },
+  { key: 'facebook', label: 'Facebook', Icon: Facebook },
+  { key: 'instagram', label: 'Instagram', Icon: Instagram },
+  { key: 'x', label: 'X', Icon: Twitter },
+];
 
 export function TopBar() {
   return (
@@ -10,16 +17,11 @@ export function TopBar() {
           <a href={mailHref} className="inline-flex items-center gap-2 hover:text-white" data-testid="topbar-email"><Mail className="h-3.5 w-3.5 text-brand" aria-hidden="true" /> {site.email}</a>
         </div>
         <div className="flex items-center gap-5">
-          {site.social.linkedin && (
-            <a href={site.social.linkedin} target="_blank" rel="noopener noreferrer" aria-label="BizWing on LinkedIn" className="hover:text-white" data-testid="topbar-linkedin">
-              <Linkedin className="h-4 w-4" />
+          {socialLinks.filter((x) => site.social[x.key]).map(({ key, label, Icon }) => (
+            <a key={key} href={site.social[key]} target="_blank" rel="noopener noreferrer" aria-label={`BizWing on ${label}`} className="hover:text-white" data-testid={`topbar-${key}`}>
+              <Icon className="h-4 w-4" />
             </a>
-          )}
-          {site.social.x && (
-            <a href={site.social.x} target="_blank" rel="noopener noreferrer" aria-label="BizWing on X" className="hover:text-white" data-testid="topbar-x">
-              <Twitter className="h-4 w-4" />
-            </a>
-          )}
+          ))}
         </div>
       </div>
     </div>
