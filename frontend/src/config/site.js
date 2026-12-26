@@ -29,7 +29,7 @@ export const site = {
   // Social profile URLs. Leave a value empty to hide that icon.
   social: {
     linkedin: 'https://www.linkedin.com/company/bizwing-corporate-services-fzc-llc/',
-    instagram: '',
+    instagram: 'https://www.instagram.com/bizwingcs/',
     facebook: '',
     x: 'https://x.com/bizwingcs',
   },
