@@ -5,7 +5,7 @@
 
 export const site = {
   name: 'BizWing Corporate Services',
-  legalName: 'BizWing Corporate Services FZ L.L.C.',
+  legalName: 'BizWing Corporate Services FZC LLC',
   tagline: 'Formation. Compliance. Confidence.',
   shortDescription:
     'A UAE compliance-led advisory practice helping regulated businesses build, run and evidence AML/CFT programmes – with supporting tax, IT and corporate services.',
