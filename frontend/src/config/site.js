@@ -30,7 +30,7 @@ export const site = {
   social: {
     linkedin: 'https://www.linkedin.com/company/bizwing-corporate-services-fzc-llc/',
     instagram: 'https://www.instagram.com/bizwingcs/',
-    facebook: '',
+    facebook: 'https://www.facebook.com/profile.php?id=61597743826521',
     x: 'https://x.com/bizwingcs',
   },
 
